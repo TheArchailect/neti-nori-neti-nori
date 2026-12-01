@@ -1,0 +1,86 @@
+(
+    identifier: "f46005fccc5dbfa4bd1dbfd9b9c0539d",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 2,
+                kind: "make_vector",
+                position: (1066.8181, -75.41162),
+            ),
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (1386.8181, -34.41162),
+            ),
+            (
+                identifier: 4,
+                kind: "motion_parameter_number",
+                position: (106.81818, 139.72728),
+                name: Some("order"),
+            ),
+            (
+                identifier: 5,
+                kind: "multiply",
+                position: (426.81818, 115.72728),
+                values: {"second": Number(0.5)},
+            ),
+            (
+                identifier: 6,
+                kind: "spring",
+                position: (426.81818, -86.27272),
+                values: {"damping": Number(28.0), "start": Number(-5.0), "stiffness": Number(300.0), "target": Number(0.0)},
+            ),
+            (
+                identifier: 7,
+                kind: "delay",
+                position: (746.8182, -23.161621),
+            ),
+            (
+                identifier: 8,
+                kind: "add",
+                position: (1066.8181, 102.58838),
+                values: {"second": Number(1.25)},
+            ),
+            (
+                identifier: 9,
+                kind: "marker",
+                position: (1380.0, 210.0),
+                values: {"time": Number(0.2)},
+                name: Some("entered"),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 7, port: "seconds"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 8, port: "first"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 3, port: "duration"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 5, port: "first"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 7, port: "value"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 2, port: "y"),
+            ),
+        ],
+        next_identifier: 10,
+    ),
+)

@@ -1,0 +1,18 @@
+[package]
+name = "neti_nori_neti_nori"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs"
+
+[features]
+default = ["editor"]
+editor = ["altar_game_kit/editor"]
+
+[dependencies]
+altar_game_kit = { version = "*", default-features = false }
+neti_nori_puzzle_rules = { path = "../rules" }
+bevy_ecs = { version = "0.20", default-features = false, features = ["std", "async_executor", "multi_threaded", "backtrace", "trace", "debug"] }
+glam = { version = "0.34", features = ["bytemuck", "serde"] }
+schemars = "1.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

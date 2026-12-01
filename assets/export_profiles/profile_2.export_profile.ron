@@ -1,0 +1,7 @@
+(
+    identifier: "b825d47704fabe99b1dd8f8e569f4709",
+    name: "Browser",
+    platform: web,
+    configuration: shipping,
+    output_folder: "/home/archailect/dev/projects/neti-nori-neti-nori/target/deployment",
+)

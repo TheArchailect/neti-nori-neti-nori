@@ -1,0 +1,22 @@
+(
+    identifier: "bff61c414b8e909721b69fff078558bc",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "e5a2e3f935236b91",
+            name: Some("Tile4"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "82df425376fbcd87",
+            name: Some("tile"),
+            parent: Some("e5a2e3f935236b91"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"3195cdbdddee69634d1cbff99f2fff48",path:"sets/4_clay_painted_clay_greece/meshes.usdc/Tile4/tile.mesh"),materials:[(identifier:"c6b33c6006a9eb1e0264d761fe2f44ae",path:"sets/4_clay_painted_clay_greece/tile.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+    ],
+)

@@ -1,0 +1,48 @@
+(
+    identifier: "3dd2259e805e72e64eff9571342c4aa8",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "141c6c0d42576b3c",
+            name: Some("Stacked Tile"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_stack_motions": (enter:(identifier:"c7a130432be78d2370971bea5b9abf87",path:"motions/stacked_tiles/enter.motion_graph.ron"),land:(identifier:"ac78d4fded6e2b764088e2c7f5f42022",path:"motions/stacked_tiles/land.motion_graph.ron"),leave:(identifier:"dd21a789685ef9058e74f6e82ad60b56",path:"motions/stacked_tiles/leave.motion_graph.ron"),settle:(identifier:"c09e9f8b8e66ad026f3996eb94a53978",path:"motions/stacked_tiles/settle.motion_graph.ron"),change:(identifier:"c2dfdc14010b4186bbc88a146eea23f2",path:"motions/stacked_tiles/change.motion_graph.ron"),shift:(identifier:"b5b5cecd2b752ffe046062a93809a046",path:"motions/stacked_tiles/shift.motion_graph.ron")),
+            },
+        ),
+        (
+            identifier: "e5b16fa9df2a6d67",
+            name: Some("Tile"),
+            parent: Some("141c6c0d42576b3c"),
+            prefab: Some("sets/0_terracotta_ceramic_spain/tile.prefab.ron"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:false),
+            },
+        ),
+        (
+            identifier: "822bd0e33aa73e4d",
+            name: Some("tile_shown"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Toggle(false),bindings:[(part:"Tile",target:Shown)]),
+            },
+        ),
+        (
+            identifier: "3c5d7cf67dbbb412",
+            name: Some("tile"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Prefab((identifier:"92c54efeec1aa2022d78e4e7b397bdc2",path:"sets/0_terracotta_ceramic_spain/tile.prefab.ron")),bindings:[(part:"Tile",target:Prefab)]),
+            },
+        ),
+        (
+            identifier: "6a9356e4ff1ac3f7",
+            name: Some("level_random"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[(part:"Tile",target:PlacementInput(name:"Random",channel:1)),(part:"Tile",target:PlacementInput(name:"Region Hue",channel:0))]),
+            },
+        ),
+    ],
+)

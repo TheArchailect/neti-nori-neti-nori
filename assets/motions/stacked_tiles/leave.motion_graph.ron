@@ -1,0 +1,112 @@
+(
+    identifier: "dd21a789685ef9058e74f6e82ad60b56",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (790.0, 10.0),
+                values: {"duration": Number(0.26)},
+            ),
+            (
+                identifier: 7,
+                kind: "progress",
+                position: (-236.77264, -164.77266),
+                values: {"duration": Number(0.26)},
+            ),
+            (
+                identifier: 8,
+                kind: "ease",
+                position: (18.960976, -164.77266),
+                settings: {"curve": "out"},
+            ),
+            (
+                identifier: 9,
+                kind: "ease",
+                position: (18.960976, -17.305822),
+                settings: {"curve": "in"},
+            ),
+            (
+                identifier: 10,
+                kind: "multiply",
+                position: (274.6946, -164.77266),
+                values: {"second": Number(0.9)},
+            ),
+            (
+                identifier: 11,
+                kind: "multiply",
+                position: (274.6946, -17.305822),
+                values: {"second": Number(200.0)},
+            ),
+            (
+                identifier: 12,
+                kind: "mix",
+                position: (274.6946, 130.16101),
+                values: {"first": Number(1.0), "second": Number(0.01)},
+            ),
+            (
+                identifier: 13,
+                kind: "make_vector",
+                position: (530.4282, -164.77266),
+            ),
+            (
+                identifier: 14,
+                kind: "make_vector",
+                position: (530.4282, 6.960872),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 7, port: "progress"),
+                to: (node: 8, port: "value"),
+            ),
+            (
+                from: (node: 7, port: "progress"),
+                to: (node: 9, port: "value"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 10, port: "first"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 11, port: "first"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 12, port: "factor"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 13, port: "y"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 14, port: "x"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 14, port: "y"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 14, port: "z"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 3, port: "rotation_angle"),
+            ),
+            (
+                from: (node: 14, port: "value"),
+                to: (node: 3, port: "scale"),
+            ),
+        ],
+        next_identifier: 15,
+    ),
+)

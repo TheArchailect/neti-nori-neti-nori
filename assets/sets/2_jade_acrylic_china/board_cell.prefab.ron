@@ -1,0 +1,23 @@
+(
+    identifier: "bd769b835127c31be9804e731d90c778",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "7b7e96985d0296c3",
+            name: Some("Square_One3"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "0bba33fc44b3bc41",
+            name: Some("square_one"),
+            parent: Some("7b7e96985d0296c3"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"29f67200bf99b844e28088f1dbfbffaa",path:"sets/2_jade_acrylic_china/meshes.usdc/Square_One3/square_one.mesh"),materials:[(identifier:"c309d9e96fad9d6c11f559b9108f282a",path:"sets/2_jade_acrylic_china/board_cell.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

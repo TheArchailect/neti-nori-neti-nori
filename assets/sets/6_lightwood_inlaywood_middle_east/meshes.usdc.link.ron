@@ -1,0 +1,10 @@
+(
+    identifier: "80348ae63a5e99f08190b872351c0720",
+    source: "library:usd/board_parts/6/6_board_lightwood_tile_inlaywood_me.usdc",
+    fingerprint: (
+        path: "usd/board_parts/6/6_board_lightwood_tile_inlaywood_me.usdc",
+        byte_length: 693,
+        modified_nanoseconds: 1795608138084983100,
+        content_digest: "69d4bd4520d4e847778afd21dec23a310a4062a7d643dbda9e7b0c9af60e4603",
+    ),
+)

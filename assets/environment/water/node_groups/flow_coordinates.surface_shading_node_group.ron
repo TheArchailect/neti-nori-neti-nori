@@ -1,0 +1,295 @@
+(
+    identifier: "cc25c7a6da9d1fc8074aa126d018c30e",
+    version: 1,
+    format: "surface_shading_node_group",
+    graph: (
+        nodes: [
+            (
+                identifier: 8,
+                kind: "vector_math",
+                position: (1673.2411, 767.213),
+                values: {"scale": Float(0.1)},
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 9,
+                kind: "math",
+                position: (73.241104, 723.0471),
+                values: {"second": Float(1.0)},
+                settings: {"operation": "divide"},
+            ),
+            (
+                identifier: 10,
+                kind: "math",
+                position: (393.2411, 748.9221),
+                settings: {"operation": "fraction"},
+            ),
+            (
+                identifier: 11,
+                kind: "math",
+                position: (393.2411, 594.9221),
+            ),
+            (
+                identifier: 12,
+                kind: "math",
+                position: (713.2411, 646.12213),
+                settings: {"operation": "fraction"},
+            ),
+            (
+                identifier: 13,
+                kind: "vector_math",
+                position: (1033.2411, 1005.12213),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 14,
+                kind: "vector_math",
+                position: (1353.2411, 558.0918),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 15,
+                kind: "vector_math",
+                position: (1353.2411, 914.09186),
+                values: {"scale": Float(1.0)},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 16,
+                kind: "vector_math",
+                position: (1673.2411, 498.99078),
+                values: {"scale": Float(1.0)},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 17,
+                kind: "math",
+                position: (713.2411, 492.12213),
+                values: {"second": Float(2.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 18,
+                kind: "math",
+                position: (1033.2411, 428.12213),
+                values: {"second": Float(1.0)},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 19,
+                kind: "math",
+                position: (1353.2411, 384.12213),
+                settings: {"operation": "absolute"},
+            ),
+            (
+                identifier: 26,
+                kind: "node_group_input_vector",
+                position: (1033.2411, 745.12213),
+                values: {"default": Vector3((0.0, 0.0, 0.0))},
+                name: Some("Position"),
+            ),
+            (
+                identifier: 27,
+                kind: "node_group_input_float",
+                position: (-246.7589, 719.9221),
+                values: {"default": Float(0.5)},
+                name: Some("Time"),
+            ),
+            (
+                identifier: 28,
+                kind: "node_group_input_vector",
+                position: (393.2411, 902.9221),
+                values: {"default": Vector3((0.0, 0.0, 0.0))},
+                name: Some("Flow"),
+            ),
+            (
+                identifier: 29,
+                kind: "node_group_output_vector",
+                position: (2633.2412, 470.0977),
+                name: Some("Coordinates B"),
+            ),
+            (
+                identifier: 30,
+                kind: "node_group_output_float",
+                position: (1673.2411, 384.12213),
+                name: Some("Blend"),
+            ),
+            (
+                identifier: 31,
+                kind: "node_group_output_vector",
+                position: (1993.2411, 767.213),
+                name: Some("Coordinates A"),
+            ),
+            (
+                identifier: 32,
+                kind: "node_group_input_float",
+                position: (-246.7589, 852.4221),
+                values: {"default": Float(4.0)},
+                name: Some("Cycle"),
+            ),
+            (
+                identifier: 33,
+                kind: "node_group_input_float",
+                position: (1033.2411, 875.12213),
+                values: {"default": Float(1.0)},
+                name: Some("Tile Size"),
+            ),
+            (
+                identifier: 34,
+                kind: "math",
+                position: (713.2411, 1002.12213),
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 35,
+                kind: "math",
+                position: (1033.2411, 591.12213),
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 36,
+                kind: "vector_math",
+                position: (713.2411, 800.12213),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 37,
+                kind: "math",
+                position: (1353.2411, 760.0918),
+                values: {"first": Float(1.0)},
+                settings: {"operation": "divide"},
+            ),
+            (
+                identifier: 38,
+                kind: "vector_math",
+                position: (1993.2411, 519.4066),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 39,
+                kind: "vector_math",
+                position: (2313.2412, 470.0977),
+                values: {"second": Vector3((0.37, 0.61, 0.0))},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 10, port: "first"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 11, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 12, port: "first"),
+            ),
+            (
+                from: (node: 13, port: "vector"),
+                to: (node: 15, port: "second"),
+            ),
+            (
+                from: (node: 14, port: "vector"),
+                to: (node: 16, port: "second"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 17, port: "first"),
+            ),
+            (
+                from: (node: 17, port: "value"),
+                to: (node: 18, port: "first"),
+            ),
+            (
+                from: (node: 18, port: "value"),
+                to: (node: 19, port: "first"),
+            ),
+            (
+                from: (node: 27, port: "value"),
+                to: (node: 9, port: "first"),
+            ),
+            (
+                from: (node: 19, port: "value"),
+                to: (node: 30, port: "value"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 34, port: "first"),
+            ),
+            (
+                from: (node: 34, port: "value"),
+                to: (node: 13, port: "scale"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 35, port: "first"),
+            ),
+            (
+                from: (node: 35, port: "value"),
+                to: (node: 14, port: "scale"),
+            ),
+            (
+                from: (node: 28, port: "value"),
+                to: (node: 36, port: "first"),
+            ),
+            (
+                from: (node: 32, port: "value"),
+                to: (node: 36, port: "scale"),
+            ),
+            (
+                from: (node: 36, port: "vector"),
+                to: (node: 13, port: "first"),
+            ),
+            (
+                from: (node: 36, port: "vector"),
+                to: (node: 14, port: "first"),
+            ),
+            (
+                from: (node: 32, port: "value"),
+                to: (node: 9, port: "second"),
+            ),
+            (
+                from: (node: 26, port: "value"),
+                to: (node: 15, port: "first"),
+            ),
+            (
+                from: (node: 26, port: "value"),
+                to: (node: 16, port: "first"),
+            ),
+            (
+                from: (node: 33, port: "value"),
+                to: (node: 37, port: "second"),
+            ),
+            (
+                from: (node: 15, port: "vector"),
+                to: (node: 8, port: "first"),
+            ),
+            (
+                from: (node: 37, port: "value"),
+                to: (node: 8, port: "scale"),
+            ),
+            (
+                from: (node: 8, port: "vector"),
+                to: (node: 31, port: "value"),
+            ),
+            (
+                from: (node: 16, port: "vector"),
+                to: (node: 38, port: "first"),
+            ),
+            (
+                from: (node: 37, port: "value"),
+                to: (node: 38, port: "scale"),
+            ),
+            (
+                from: (node: 38, port: "vector"),
+                to: (node: 39, port: "first"),
+            ),
+            (
+                from: (node: 39, port: "vector"),
+                to: (node: 29, port: "value"),
+            ),
+        ],
+        next_identifier: 40,
+    ),
+)

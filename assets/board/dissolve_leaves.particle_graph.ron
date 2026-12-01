@@ -1,0 +1,179 @@
+(
+    identifier: "1ab4aa3dccf3473441599ab31a947ada",
+    version: 1,
+    format: "particle_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "spawn_particles",
+                position: (650.0, -570.0),
+                values: {"lifetime": Number(3.0), "maximum_particles": Number(1000.0), "per_area": Number(1.5), "rate": Number(0.0), "size": Number(0.5)},
+            ),
+            (
+                identifier: 2,
+                kind: "update_particles",
+                position: (930.0, 250.0),
+            ),
+            (
+                identifier: 3,
+                kind: "render_particles",
+                position: (930.0, -270.0),
+                values: {"bend": Number(24.0), "bounds_radius": Number(6.0), "detail": Number(3.0), "hardness": Number(0.6), "lighting": Number(0.5), "translucency": Number(0.5)},
+                settings: {"faces": "own_rotation", "sprite": "leaf"},
+            ),
+            (
+                identifier: 4,
+                kind: "spread_front",
+                position: (-119.99999, -269.99997),
+            ),
+            (
+                identifier: 5,
+                kind: "emitter_transform",
+                position: (229.99998, -269.99997),
+            ),
+            (
+                identifier: 6,
+                kind: "cone_direction",
+                position: (-120.0, -10.0),
+                values: {"angle": Number(50.0)},
+            ),
+            (
+                identifier: 7,
+                kind: "vector_math",
+                position: (230.0, -10.0),
+                values: {"scale": Number(2.4)},
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 8,
+                kind: "particle",
+                position: (-530.0, 400.0),
+            ),
+            (
+                identifier: 9,
+                kind: "wind",
+                position: (230.0, 260.0),
+            ),
+            (
+                identifier: 10,
+                kind: "drag",
+                position: (580.0, 260.0),
+                values: {"edge_on": Number(0.25), "rate": Number(1.8)},
+            ),
+            (
+                identifier: 11,
+                kind: "integrate",
+                position: (580.0, 520.0),
+                values: {"rate": Vector((0.0, -1.1, 0.0))},
+            ),
+            (
+                identifier: 12,
+                kind: "mix_vector",
+                position: (230.0, 720.0),
+                values: {"first": Vector((0.2, 0.4, 0.1)), "second": Vector((0.7, 0.5, 0.06))},
+            ),
+            (
+                identifier: 13,
+                kind: "map_range",
+                position: (-120.0, 520.0),
+                values: {"from_minimum": Number(0.6), "to_maximum": Number(0.0), "to_minimum": Number(1.0)},
+            ),
+            (
+                identifier: 14,
+                kind: "spin",
+                position: (253.33333, -499.99997),
+                values: {"speed": Number(360.0), "variation": Number(0.6)},
+            ),
+            (
+                identifier: 15,
+                kind: "random_vector",
+                position: (-113.33333, -499.99997),
+                values: {"maximum": Vector((360.0, 360.0, 360.0))},
+            ),
+            (
+                identifier: 16,
+                kind: "random",
+                position: (-363.3333, 246.66666),
+                values: {"maximum": Number(3.2), "minimum": Number(1.8)},
+            ),
+            (
+                identifier: 17,
+                kind: "random",
+                position: (-463.3333, -99.99999),
+                values: {"maximum": Number(1.35), "minimum": Number(0.6)},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 4, port: "position"),
+                to: (node: 5, port: "value"),
+            ),
+            (
+                from: (node: 5, port: "vector"),
+                to: (node: 1, port: "position"),
+            ),
+            (
+                from: (node: 6, port: "direction"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "vector"),
+                to: (node: 1, port: "velocity"),
+            ),
+            (
+                from: (node: 8, port: "position"),
+                to: (node: 9, port: "position"),
+            ),
+            (
+                from: (node: 8, port: "velocity"),
+                to: (node: 10, port: "velocity"),
+            ),
+            (
+                from: (node: 9, port: "velocity"),
+                to: (node: 10, port: "air"),
+            ),
+            (
+                from: (node: 10, port: "velocity"),
+                to: (node: 11, port: "value"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 2, port: "velocity"),
+            ),
+            (
+                from: (node: 8, port: "random"),
+                to: (node: 12, port: "factor"),
+            ),
+            (
+                from: (node: 12, port: "vector"),
+                to: (node: 3, port: "color"),
+            ),
+            (
+                from: (node: 8, port: "life"),
+                to: (node: 13, port: "value"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 3, port: "opacity"),
+            ),
+            (
+                from: (node: 14, port: "spin"),
+                to: (node: 1, port: "spin"),
+            ),
+            (
+                from: (node: 15, port: "vector"),
+                to: (node: 1, port: "rotation"),
+            ),
+            (
+                from: (node: 16, port: "value"),
+                to: (node: 1, port: "lifetime"),
+            ),
+            (
+                from: (node: 17, port: "value"),
+                to: (node: 1, port: "size"),
+            ),
+        ],
+        next_identifier: 18,
+    ),
+)

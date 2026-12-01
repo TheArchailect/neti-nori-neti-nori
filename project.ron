@@ -1,0 +1,8 @@
+(
+    display_name: "neti-nori-neti-nori",
+    startup_scene: "scenes/main.scene.ron",
+    title_graphic: Some("opening/neti-nori_logo_aligned_to_first_board.svg"),
+    startup_user_interface: None,
+    startup_console_lines: [],
+    export_executable_name: "neti_nori_neti_nori",
+)

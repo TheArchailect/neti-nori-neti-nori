@@ -1,0 +1,10 @@
+(
+    identifier: "f78009e006a7f23b54d4f31280a2a742",
+    source: "library:usd/board_parts/4/4_board_clay_tile_paintedclay_greece.usdc",
+    fingerprint: (
+        path: "usd/board_parts/4/4_board_clay_tile_paintedclay_greece.usdc",
+        byte_length: 693,
+        modified_nanoseconds: 1795608125336181032,
+        content_digest: "69d4bd4520d4e847778afd21dec23a310a4062a7d643dbda9e7b0c9af60e4603",
+    ),
+)

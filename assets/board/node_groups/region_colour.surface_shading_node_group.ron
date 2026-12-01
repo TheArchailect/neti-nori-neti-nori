@@ -1,0 +1,38 @@
+(
+    identifier: "526b7349db05c2fe80bf40757246bd04",
+    version: 1,
+    format: "surface_shading_node_group",
+    graph: (
+        nodes: [
+            (
+                identifier: 29,
+                kind: "placement_input",
+                position: (2593.4875, 95.384735),
+                name: Some("Region Hue"),
+            ),
+            (
+                identifier: 30,
+                kind: "node_group_output_color",
+                position: (3520.0, 178.0),
+                name: Some("Color"),
+            ),
+            (
+                identifier: 31,
+                kind: "palette",
+                position: (3039.9998, 80.000015),
+                values: {"count": Float(7.0), "subdivide": Float(1.0), "swatch_1": Vector3((0.0042, 0.29, 0.8054)), "swatch_2": Vector3((0.4667, 0.3871, 0.0199)), "swatch_3": Vector3((0.787, 0.0549, 0.0549)), "swatch_4": Vector3((0.0445, 0.5547, 0.0667)), "swatch_5": Vector3((0.7238, 0.2304, 0.0115)), "swatch_6": Vector3((0.666, 0.5846, 0.5846)), "swatch_7": Vector3((0.0297, 0.1215, 0.1187))},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 29, port: "value"),
+                to: (node: 31, port: "pick"),
+            ),
+            (
+                from: (node: 31, port: "color"),
+                to: (node: 30, port: "value"),
+            ),
+        ],
+        next_identifier: 32,
+    ),
+)

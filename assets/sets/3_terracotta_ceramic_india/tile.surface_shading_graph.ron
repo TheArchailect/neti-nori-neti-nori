@@ -1,0 +1,346 @@
+(
+    identifier: "e5368df5364f5ed7830f012221fde2f2",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (4870.0, 260.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (4480.0, 168.60889),
+                values: {"base_color": Vector3((1.0, 1.0, 1.0)), "base_diffuse_roughness": Float(0.0), "base_metalness": Float(1.0), "base_weight": Float(1.0), "coat_color": Vector3((1.0, 1.0, 1.0)), "coat_index_of_refraction": Float(1.600000023841858), "coat_roughness": Float(0.0), "coat_weight": Float(0.0), "emission_color": Vector3((0.0262, 0.8148, 0.9647)), "emission_luminance": Float(0.0), "fuzz_color": Vector3((1.0, 1.0, 1.0)), "fuzz_roughness": Float(0.5), "fuzz_weight": Float(0.0), "specular_color": Vector3((1.0, 1.0, 1.0)), "specular_index_of_refraction": Float(1.5), "specular_roughness": Float(1.0), "specular_weight": Float(1.0), "transmission_color": Vector3((1.0, 1.0, 1.0)), "transmission_depth": Float(0.0), "transmission_weight": Float(0.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "mix_color",
+                position: (4160.0, 231.2229),
+            ),
+            (
+                identifier: 4,
+                kind: "mix_color",
+                position: (3840.0, 120.55365),
+            ),
+            (
+                identifier: 5,
+                kind: "image_texture",
+                position: (3520.0, 0.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"7c3665ed2fc54c3fa1fc21c1cb1f5450",path:"sets/3_terracotta_ceramic_india/tile_basecolor.png"))),
+            ),
+            (
+                identifier: 6,
+                kind: "vector_math",
+                position: (1920.0, 441.9677),
+                settings: {"operation": "add"},
+            ),
+            (
+                identifier: 7,
+                kind: "vector_math",
+                position: (1600.0, 401.1277),
+                values: {"scale": Float(0.5)},
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 8,
+                kind: "texture_coordinate",
+                position: (960.0, 472.64764),
+            ),
+            (
+                identifier: 9,
+                kind: "mapping",
+                position: (1280.0, 448.64764),
+                values: {"location": Vector3((0.0, 1.0, 0.0)), "scale": Vector3((1.0, -1.0, 1.0))},
+            ),
+            (
+                identifier: 10,
+                kind: "combine_xyz",
+                position: (1600.0, 603.1277),
+            ),
+            (
+                identifier: 11,
+                kind: "math",
+                position: (640.0, 661.98096),
+                values: {"second": Float(1.0)},
+                settings: {"operation": "modulo"},
+            ),
+            (
+                identifier: 12,
+                kind: "math",
+                position: (320.0, 714.98096),
+                values: {"second": Float(0.5)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 13,
+                kind: "float_parameter",
+                position: (0.0, 738.98096),
+                values: {"value": Float(0.0)},
+                name: Some("Variant"),
+                parameter_identifier: Some("44be4d05c261bd2d"),
+            ),
+            (
+                identifier: 14,
+                kind: "math",
+                position: (1280.0, 671.84766),
+                values: {"second": Float(0.5)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 15,
+                kind: "math",
+                position: (960.0, 685.04767),
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 16,
+                kind: "mapping",
+                position: (2240.0, 417.75433),
+                values: {"location": Vector3((0.0, 1.0, 0.0)), "scale": Vector3((1.0, -1.0, 1.0))},
+            ),
+            (
+                identifier: 17,
+                kind: "vector_math",
+                position: (3520.0, 178.0),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 18,
+                kind: "color_parameter",
+                position: (3110.0, -90.0),
+                values: {"value": Vector3((0.5, 0.0, 0.0))},
+                name: Some("Pattern Colour"),
+                parameter_identifier: Some("6db941d0ed93d1d0"),
+            ),
+            (
+                identifier: 19,
+                kind: "math",
+                position: (3200.0, 312.76917),
+                values: {"second": Float(2.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 20,
+                kind: "image_texture",
+                position: (2530.0, 190.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"3cb75729e4efaf3c89a817580ecce5a7",path:"sets/3_terracotta_ceramic_india/tile_data.png"))),
+            ),
+            (
+                identifier: 21,
+                kind: "separate_color",
+                position: (2880.0, 300.18176),
+            ),
+            (
+                identifier: 22,
+                kind: "vector_math",
+                position: (3840.0, 298.55365),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 23,
+                kind: "color_parameter",
+                position: (3340.0, 800.0),
+                values: {"value": Vector3((0.23000000417232513, 0.04500000178813934, 0.026000000536441803))},
+                name: Some("Outline Colour"),
+                parameter_identifier: Some("4b73d443d648fb8c"),
+            ),
+            (
+                identifier: 24,
+                kind: "image_texture",
+                position: (3840.0, 492.55365),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"b6510f2a731d047880c41cf12b9e8406",path:"sets/3_terracotta_ceramic_india/tile_orm.png"))),
+            ),
+            (
+                identifier: 25,
+                kind: "separate_color",
+                position: (4160.0, 423.56152),
+            ),
+            (
+                identifier: 26,
+                kind: "normal_map",
+                position: (4160.0, 685.8922),
+                values: {"strength": Float(1.0)},
+            ),
+            (
+                identifier: 27,
+                kind: "image_texture",
+                position: (3840.0, 670.55365),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"162f7e87d6f7382e46842d1237ba5943",path:"sets/3_terracotta_ceramic_india/tile_normal.png"))),
+            ),
+            (
+                identifier: 69,
+                kind: "node_group_call",
+                position: (2760.0, 40.0),
+                call: Some((node_group: "526b7349db05c2fe80bf40757246bd04", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_30", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 74,
+                kind: "node_group_call",
+                position: (4353.8447, 954.8889),
+                call: Some((node_group: "0d074e44304e2d054d9e8708476e34d7", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_7", label: "Opacity Mask", port_type: Float), (identifier: "output_8", label: "Glow", port_type: Float)], settings: [], role: Call))),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 8, port: "texture_coordinate"),
+                to: (node: 9, port: "vector"),
+            ),
+            (
+                from: (node: 9, port: "vector"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "vector"),
+                to: (node: 6, port: "first"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 12, port: "first"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 11, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 10, port: "x"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 15, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 15, port: "second"),
+            ),
+            (
+                from: (node: 15, port: "value"),
+                to: (node: 14, port: "first"),
+            ),
+            (
+                from: (node: 14, port: "value"),
+                to: (node: 10, port: "y"),
+            ),
+            (
+                from: (node: 10, port: "vector"),
+                to: (node: 6, port: "second"),
+            ),
+            (
+                from: (node: 6, port: "vector"),
+                to: (node: 16, port: "vector"),
+            ),
+            (
+                from: (node: 16, port: "vector"),
+                to: (node: 5, port: "vector"),
+            ),
+            (
+                from: (node: 5, port: "color"),
+                to: (node: 4, port: "first"),
+            ),
+            (
+                from: (node: 16, port: "vector"),
+                to: (node: 20, port: "vector"),
+            ),
+            (
+                from: (node: 20, port: "color"),
+                to: (node: 21, port: "color"),
+            ),
+            (
+                from: (node: 21, port: "green"),
+                to: (node: 19, port: "first"),
+            ),
+            (
+                from: (node: 19, port: "value"),
+                to: (node: 17, port: "scale"),
+            ),
+            (
+                from: (node: 17, port: "vector"),
+                to: (node: 4, port: "second"),
+            ),
+            (
+                from: (node: 21, port: "red"),
+                to: (node: 4, port: "factor"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 3, port: "first"),
+            ),
+            (
+                from: (node: 23, port: "value"),
+                to: (node: 22, port: "first"),
+            ),
+            (
+                from: (node: 19, port: "value"),
+                to: (node: 22, port: "scale"),
+            ),
+            (
+                from: (node: 22, port: "vector"),
+                to: (node: 3, port: "second"),
+            ),
+            (
+                from: (node: 21, port: "blue"),
+                to: (node: 3, port: "factor"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 16, port: "vector"),
+                to: (node: 24, port: "vector"),
+            ),
+            (
+                from: (node: 24, port: "color"),
+                to: (node: 25, port: "color"),
+            ),
+            (
+                from: (node: 25, port: "blue"),
+                to: (node: 2, port: "base_metalness"),
+            ),
+            (
+                from: (node: 25, port: "green"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+            (
+                from: (node: 16, port: "vector"),
+                to: (node: 27, port: "vector"),
+            ),
+            (
+                from: (node: 27, port: "color"),
+                to: (node: 26, port: "color"),
+            ),
+            (
+                from: (node: 26, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 69, port: "output_30"),
+                to: (node: 17, port: "first"),
+            ),
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 25, port: "red"),
+                to: (node: 1, port: "occlusion"),
+            ),
+            (
+                from: (node: 74, port: "output_8"),
+                to: (node: 2, port: "emission_luminance"),
+            ),
+            (
+                from: (node: 74, port: "output_7"),
+                to: (node: 1, port: "opacity_mask"),
+            ),
+        ],
+        next_identifier: 75,
+    ),
+)

@@ -1,0 +1,10 @@
+(
+    identifier: "1635c70fcc6327b17d62dae2ab3cc8f9",
+    source: "library:textures/norinori/6_board_lightwood_tile_inlaywood_me/board_data.png",
+    fingerprint: (
+        path: "textures/norinori/6_board_lightwood_tile_inlaywood_me/board_data.png",
+        byte_length: 119270,
+        modified_nanoseconds: 1796047309648518727,
+        content_digest: "880ff9e65efc410d4f32efff4691e51da474fed6b082b8afb13b8c21606010ea",
+    ),
+)

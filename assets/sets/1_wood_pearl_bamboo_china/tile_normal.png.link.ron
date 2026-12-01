@@ -1,0 +1,10 @@
+(
+    identifier: "6cfe29d4a512242bc6be75a1ad94994c",
+    source: "library:textures/norinori/1_board_wood_tile_pearlbamboo_china/tile_normal.png",
+    fingerprint: (
+        path: "textures/norinori/1_board_wood_tile_pearlbamboo_china/tile_normal.png",
+        byte_length: 2489227,
+        modified_nanoseconds: 1795608107178463073,
+        content_digest: "2b5ced761a1290be1266cbe274eceea7b8281de04c4a590c298f11220af1eda5",
+    ),
+)

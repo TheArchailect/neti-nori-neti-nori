@@ -1,0 +1,10 @@
+(
+    identifier: "fb15f144acd5575c2d613493a13caae9",
+    source: "library:usd/board_parts/0/marker.usd",
+    fingerprint: (
+        path: "usd/board_parts/0/marker.usd",
+        byte_length: 238580,
+        modified_nanoseconds: 1796047217766907307,
+        content_digest: "363af53db0ada134aeb93580b6582d41c99cf8ec55c5ecce8638f2173c9c69c7",
+    ),
+)

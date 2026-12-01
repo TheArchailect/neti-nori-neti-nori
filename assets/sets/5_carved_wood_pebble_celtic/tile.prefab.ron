@@ -1,0 +1,22 @@
+(
+    identifier: "2504e51a7164c95fee7f8995c047cafe",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "d1e7554ac4723a28",
+            name: Some("Tile5"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "065175481d0d649a",
+            name: Some("tile"),
+            parent: Some("d1e7554ac4723a28"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"667ecc91739b60835d5f4a5e09710537",path:"sets/5_carved_wood_pebble_celtic/meshes.usdc/Tile5/tile.mesh"),materials:[(identifier:"e393baf915b3abf4566b7fde7d30f33a",path:"sets/5_carved_wood_pebble_celtic/tile.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+    ],
+)

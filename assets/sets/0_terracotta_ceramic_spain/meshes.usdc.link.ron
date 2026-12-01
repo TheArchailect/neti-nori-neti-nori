@@ -1,0 +1,10 @@
+(
+    identifier: "b33520a1992161ae91a17e70781e9e51",
+    source: "library:usd/board_parts/0/0_board_terracotta_tile_ceramic_spain.usdc",
+    fingerprint: (
+        path: "usd/board_parts/0/0_board_terracotta_tile_ceramic_spain.usdc",
+        byte_length: 693,
+        modified_nanoseconds: 1795608101010558914,
+        content_digest: "69d4bd4520d4e847778afd21dec23a310a4062a7d643dbda9e7b0c9af60e4603",
+    ),
+)

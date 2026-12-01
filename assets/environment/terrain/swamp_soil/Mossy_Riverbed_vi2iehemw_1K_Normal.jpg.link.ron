@@ -1,0 +1,10 @@
+(
+    identifier: "111fb6cf0954cd7a0ff9dfc9ace1b1f6",
+    source: "library:textures/mossy_riverbed_vi2iehemw_1k/Mossy_Riverbed_vi2iehemw_1K_Normal.jpg",
+    fingerprint: (
+        path: "textures/mossy_riverbed_vi2iehemw_1k/Mossy_Riverbed_vi2iehemw_1K_Normal.jpg",
+        byte_length: 2314485,
+        modified_nanoseconds: 1729084150000000000,
+        content_digest: "5f6c799efb6f646ae18158e6a825924a68ff31652b495340d264465f57a1bc16",
+    ),
+)

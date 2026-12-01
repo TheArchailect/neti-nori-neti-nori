@@ -1,0 +1,10 @@
+(
+    identifier: "d5345b3a893d7262135c0e02968e43d4",
+    source: "library:textures/norinori/5_board_carvedwood_tile_pebble_celtic/tile_roughness.png",
+    fingerprint: (
+        path: "textures/norinori/5_board_carvedwood_tile_pebble_celtic/tile_roughness.png",
+        byte_length: 211641,
+        modified_nanoseconds: 1795608130960093709,
+        content_digest: "16d789f7185516e416f3b6ad86fd17002afbf0ef9c3d480a202d66c55a3062de",
+    ),
+)

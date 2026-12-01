@@ -1,0 +1,113 @@
+(
+    identifier: "c6b33c6006a9eb1e0264d761fe2f44ae",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (960.0, 82.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (640.0, 82.0),
+                values: {"base_color": Vector3((1.0, 1.0, 1.0)), "base_diffuse_roughness": Float(0.0), "base_metalness": Float(1.0), "base_weight": Float(1.0), "coat_color": Vector3((1.0, 1.0, 1.0)), "coat_index_of_refraction": Float(1.600000023841858), "coat_roughness": Float(0.0), "coat_weight": Float(0.0), "emission_color": Vector3((0.0262, 0.8148, 0.9647)), "emission_luminance": Float(0.0), "fuzz_color": Vector3((1.0, 1.0, 1.0)), "fuzz_roughness": Float(0.5), "fuzz_weight": Float(0.0), "specular_color": Vector3((1.0, 1.0, 1.0)), "specular_index_of_refraction": Float(1.5), "specular_roughness": Float(1.0), "specular_weight": Float(1.0), "transmission_color": Vector3((1.0, 1.0, 1.0)), "transmission_depth": Float(0.0), "transmission_weight": Float(0.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "image_texture",
+                position: (320.0, 0.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"9e1f6d46f74c870c1732f2c23c9d122d",path:"sets/4_clay_painted_clay_greece/tile_basecolor.png"))),
+            ),
+            (
+                identifier: 4,
+                kind: "image_texture",
+                position: (0.0, 250.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"3d78487fe90dcd70f0f37a5035f38b58",path:"sets/4_clay_painted_clay_greece/tile_metalness.png"))),
+            ),
+            (
+                identifier: 5,
+                kind: "separate_color",
+                position: (320.0, 178.0),
+            ),
+            (
+                identifier: 6,
+                kind: "image_texture",
+                position: (0.0, 428.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"70dfb7d6ccf20d74f16c637ace935ee4",path:"sets/4_clay_painted_clay_greece/tile_roughness.png"))),
+            ),
+            (
+                identifier: 7,
+                kind: "separate_color",
+                position: (320.0, 356.0),
+            ),
+            (
+                identifier: 8,
+                kind: "normal_map",
+                position: (320.0, 634.0),
+                values: {"strength": Float(1.0)},
+            ),
+            (
+                identifier: 9,
+                kind: "image_texture",
+                position: (0.0, 658.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"0820d45c446f06d44c831cabb36bdbc9",path:"sets/4_clay_painted_clay_greece/tile_normal.png"))),
+            ),
+            (
+                identifier: 10,
+                kind: "node_group_call",
+                position: (587.85254, 889.0576),
+                call: Some((node_group: "0d074e44304e2d054d9e8708476e34d7", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_7", label: "Opacity Mask", port_type: Float), (identifier: "output_8", label: "Glow", port_type: Float)], settings: [], role: Call))),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 5, port: "color"),
+            ),
+            (
+                from: (node: 5, port: "red"),
+                to: (node: 2, port: "base_metalness"),
+            ),
+            (
+                from: (node: 6, port: "color"),
+                to: (node: 7, port: "color"),
+            ),
+            (
+                from: (node: 7, port: "red"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+            (
+                from: (node: 9, port: "color"),
+                to: (node: 8, port: "color"),
+            ),
+            (
+                from: (node: 8, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 10, port: "output_8"),
+                to: (node: 2, port: "emission_luminance"),
+            ),
+            (
+                from: (node: 10, port: "output_7"),
+                to: (node: 1, port: "opacity_mask"),
+            ),
+        ],
+        next_identifier: 11,
+    ),
+)

@@ -1,0 +1,10 @@
+(
+    identifier: "ba1a77e3f1b473c3a011a0a83e2a9618",
+    source: "library:textures/norinori/4_board_clay_tile_paintedclay_greece/board_data.png",
+    fingerprint: (
+        path: "textures/norinori/4_board_clay_tile_paintedclay_greece/board_data.png",
+        byte_length: 117988,
+        modified_nanoseconds: 1796047270962104480,
+        content_digest: "dfad452b94b8322a831595972d864f586480d0ad3e3ca065a8d853de5c4db5f6",
+    ),
+)

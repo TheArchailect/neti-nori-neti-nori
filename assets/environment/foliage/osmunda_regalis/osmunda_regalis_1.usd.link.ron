@@ -1,0 +1,10 @@
+(
+    identifier: "cf2628e315ebfead8a51b88e56f79418",
+    source: "library:usd/foliage/osmunda_regalis/osmunda_regalis_1.usd",
+    fingerprint: (
+        path: "usd/foliage/osmunda_regalis/osmunda_regalis_1.usd",
+        byte_length: 4804495,
+        modified_nanoseconds: 1795181311970558772,
+        content_digest: "86d3df5bf31bb4cb7e34f1240f78a3dc1f9e0f74261535baf19d62fbec8637d7",
+    ),
+)

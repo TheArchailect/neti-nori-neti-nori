@@ -1,0 +1,16 @@
+(
+    identifier: "3ad4eba8e180fc827c9f29ae6969897b",
+    version: 1,
+    format: "motion_parameter_overrides",
+    parent: "ced6957151f1ea09759115fe0d239fcf",
+    overrides: (
+        values: {
+            "0fa337fc2a68f365": Number(0.397),
+            "354ba05390992aa5": Number(0.12),
+            "67bc0f4809ea085d": Number(2.5),
+            "7586b314f7dd36a8": Number(18.0),
+            "8913be7a7bd2e563": Number(0.55),
+            "d37291141ae89c6f": Number(0.6),
+        },
+    ),
+)

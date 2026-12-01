@@ -1,0 +1,129 @@
+(
+    identifier: "d90c90561a67d0bdc60bee45e96ad4b0",
+    version: 1,
+    format: "geometry_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "output",
+                position: (2063.182, -217.54544),
+            ),
+            (
+                identifier: 2,
+                kind: "number_parameter",
+                position: (143.18181, -138.93433),
+                values: {"value": Number(4.0)},
+                name: Some("board_size"),
+                parameter_identifier: Some("9ddc362420702132"),
+            ),
+            (
+                identifier: 3,
+                kind: "point_grid",
+                position: (463.18182, -174.93433),
+                settings: {"origin": "centre"},
+            ),
+            (
+                identifier: 4,
+                kind: "vector_parameter",
+                position: (1419.9999, 152.0),
+                name: Some("ignition"),
+                parameter_identifier: Some("95c8ee373ffdc071"),
+            ),
+            (
+                identifier: 5,
+                kind: "placement_meshes",
+                position: (1099.9999, -40.0),
+            ),
+            (
+                identifier: 6,
+                kind: "scatter_on_surface",
+                position: (1420.0001, -50.0),
+                values: {"density": Number(60.0)},
+            ),
+            (
+                identifier: 7,
+                kind: "spread",
+                position: (1969.9999, 360.0),
+                values: {"acceleration": Number(6.0), "reach": Number(0.3)},
+            ),
+            (
+                identifier: 8,
+                kind: "place_on_points",
+                position: (783.1818, -198.93433),
+                extra: (definitions: [(identifier:"bae43314796b7e23493849d9d71d55ab",path:"board/cell.prefab.ron")]),
+            ),
+            (
+                identifier: 9,
+                kind: "grid",
+                position: (718.191, 676.34674),
+            ),
+            (
+                identifier: 10,
+                kind: "transform",
+                position: (1415.3508, 676.34674),
+                values: {"scale": Vector((1.1, 1.0, 1.1)), "translation": Vector((0.0, 0.02, 0.0))},
+            ),
+            (
+                identifier: 11,
+                kind: "transform",
+                position: (649.99994, 320.0),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 3, port: "columns"),
+            ),
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 3, port: "rows"),
+            ),
+            (
+                from: (node: 3, port: "points"),
+                to: (node: 8, port: "points"),
+            ),
+            (
+                from: (node: 8, port: "placements"),
+                to: (node: 1, port: "placements"),
+            ),
+            (
+                from: (node: 8, port: "placements"),
+                to: (node: 5, port: "placements"),
+            ),
+            (
+                from: (node: 5, port: "mesh"),
+                to: (node: 6, port: "mesh"),
+            ),
+            (
+                from: (node: 6, port: "points"),
+                to: (node: 7, port: "points"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 7, port: "ignition"),
+            ),
+            (
+                from: (node: 7, port: "points"),
+                to: (node: 1, port: "spread"),
+            ),
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 9, port: "width"),
+            ),
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 9, port: "depth"),
+            ),
+            (
+                from: (node: 9, port: "mesh"),
+                to: (node: 10, port: "mesh"),
+            ),
+            (
+                from: (node: 10, port: "mesh"),
+                to: (node: 1, port: "mesh"),
+            ),
+        ],
+        next_identifier: 12,
+    ),
+)

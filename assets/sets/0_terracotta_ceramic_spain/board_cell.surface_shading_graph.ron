@@ -1,0 +1,177 @@
+(
+    identifier: "b0ec403af51ed531bcf35b31751bdffa",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (1920.0, 162.66666),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (1600.0, 162.66666),
+                values: {"base_color": Vector3((1.0, 1.0, 1.0)), "base_diffuse_roughness": Float(0.0), "base_metalness": Float(1.0), "base_weight": Float(1.0), "coat_color": Vector3((1.0, 1.0, 1.0)), "coat_index_of_refraction": Float(1.600000023841858), "coat_roughness": Float(0.0), "coat_weight": Float(0.0), "emission_color": Vector3((1.0, 1.0, 1.0)), "emission_luminance": Float(0.0), "fuzz_color": Vector3((1.0, 1.0, 1.0)), "fuzz_roughness": Float(0.5), "fuzz_weight": Float(0.0), "specular_color": Vector3((1.0, 1.0, 1.0)), "specular_index_of_refraction": Float(1.5), "specular_roughness": Float(1.0), "specular_weight": Float(1.0), "transmission_color": Vector3((1.0, 1.0, 1.0)), "transmission_depth": Float(0.0), "transmission_weight": Float(0.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "mix_color",
+                position: (1280.0, 116.0),
+            ),
+            (
+                identifier: 4,
+                kind: "image_texture",
+                position: (960.0, 0.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"5f2240bad1a162ef4c9c3e9f270c3535",path:"sets/0_terracotta_ceramic_spain/board_cell_basecolor.png"))),
+            ),
+            (
+                identifier: 5,
+                kind: "vector_math",
+                position: (960.0, 178.0),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 6,
+                kind: "color_parameter",
+                position: (190.0, 110.0),
+                values: {"value": Vector3((0.6200000047683716, 0.47999998927116394, 0.1599999964237213))},
+                name: Some("Region Colour"),
+                parameter_identifier: Some("89d5325eb16cbec3"),
+            ),
+            (
+                identifier: 7,
+                kind: "math",
+                position: (640.0, 285.33334),
+                values: {"second": Float(2.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 8,
+                kind: "image_texture",
+                position: (0.0, 398.33334),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"293babfb80fad88e2fa150af0afd6c5e",path:"sets/0_terracotta_ceramic_spain/board_cell_data.png"))),
+            ),
+            (
+                identifier: 9,
+                kind: "separate_color",
+                position: (320.0, 326.33337),
+            ),
+            (
+                identifier: 10,
+                kind: "image_texture",
+                position: (960.0, 372.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"80cee7ed34b5bb18bb2835dbf9259925",path:"sets/0_terracotta_ceramic_spain/board_cell_orm.png"))),
+            ),
+            (
+                identifier: 11,
+                kind: "separate_color",
+                position: (1280.0, 294.0),
+            ),
+            (
+                identifier: 12,
+                kind: "normal_map",
+                position: (1280.0, 714.6666),
+                values: {"strength": Float(1.0)},
+            ),
+            (
+                identifier: 13,
+                kind: "image_texture",
+                position: (960.0, 738.6666),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"a80b6f7790a47f4d160a23d66741725b",path:"sets/0_terracotta_ceramic_spain/board_cell_normal.png"))),
+            ),
+            (
+                identifier: 14,
+                kind: "color_parameter",
+                position: (570.0, -80.0),
+                values: {"value": Vector3((0.23000000417232513, 0.04500000178813934, 0.026000000536441803))},
+                name: Some("Outline Colour"),
+                parameter_identifier: Some("2ef7b5290b226c98"),
+            ),
+            (
+                identifier: 15,
+                kind: "node_group_call",
+                position: (210.0, -21.666668),
+                call: Some((node_group: "526b7349db05c2fe80bf40757246bd04", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_30", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 16,
+                kind: "node_group_call",
+                position: (1535.0, 1018.3334),
+                call: Some((node_group: "0d074e44304e2d054d9e8708476e34d7", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_7", label: "Opacity Mask", port_type: Float), (identifier: "output_8", label: "Glow", port_type: Float)], settings: [], role: Call))),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 3, port: "first"),
+            ),
+            (
+                from: (node: 8, port: "color"),
+                to: (node: 9, port: "color"),
+            ),
+            (
+                from: (node: 9, port: "green"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 5, port: "scale"),
+            ),
+            (
+                from: (node: 5, port: "vector"),
+                to: (node: 3, port: "second"),
+            ),
+            (
+                from: (node: 9, port: "red"),
+                to: (node: 3, port: "factor"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 10, port: "color"),
+                to: (node: 11, port: "color"),
+            ),
+            (
+                from: (node: 11, port: "blue"),
+                to: (node: 2, port: "base_metalness"),
+            ),
+            (
+                from: (node: 11, port: "green"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+            (
+                from: (node: 13, port: "color"),
+                to: (node: 12, port: "color"),
+            ),
+            (
+                from: (node: 12, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 15, port: "output_30"),
+                to: (node: 5, port: "first"),
+            ),
+            (
+                from: (node: 16, port: "output_7"),
+                to: (node: 1, port: "opacity_mask"),
+            ),
+            (
+                from: (node: 16, port: "output_8"),
+                to: (node: 2, port: "emission_luminance"),
+            ),
+        ],
+        next_identifier: 17,
+    ),
+)

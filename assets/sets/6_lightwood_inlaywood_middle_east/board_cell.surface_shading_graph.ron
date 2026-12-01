@@ -1,0 +1,169 @@
+(
+    identifier: "7e2612b67ecfa50ee07afca6b228bf62",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (1920.0, 162.66666),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (1600.0, 162.66666),
+                values: {"base_color": Vector3((1.0, 1.0, 1.0)), "base_diffuse_roughness": Float(0.0), "base_metalness": Float(1.0), "base_weight": Float(1.0), "coat_color": Vector3((1.0, 1.0, 1.0)), "coat_index_of_refraction": Float(1.600000023841858), "coat_roughness": Float(0.0), "coat_weight": Float(0.0), "emission_color": Vector3((1.0, 1.0, 1.0)), "emission_luminance": Float(0.0), "fuzz_color": Vector3((1.0, 1.0, 1.0)), "fuzz_roughness": Float(0.5), "fuzz_weight": Float(0.0), "specular_color": Vector3((1.0, 1.0, 1.0)), "specular_index_of_refraction": Float(1.5), "specular_roughness": Float(1.0), "specular_weight": Float(1.0), "transmission_color": Vector3((1.0, 1.0, 1.0)), "transmission_depth": Float(0.0), "transmission_weight": Float(0.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "mix_color",
+                position: (1280.0, 116.0),
+            ),
+            (
+                identifier: 4,
+                kind: "image_texture",
+                position: (960.0, 0.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"83cd3f6c130817858e465f6ef5e6edb8",path:"sets/6_lightwood_inlaywood_middle_east/board_cell_basecolor.png"))),
+            ),
+            (
+                identifier: 5,
+                kind: "vector_math",
+                position: (960.0, 178.0),
+                settings: {"operation": "scale"},
+            ),
+            (
+                identifier: 6,
+                kind: "color_parameter",
+                position: (640.0, 155.33334),
+                values: {"value": Vector3((0.019999999552965164, 0.2199999988079071, 0.3199999928474426))},
+                name: Some("Region Colour"),
+                parameter_identifier: Some("42140f2d1e54c298"),
+            ),
+            (
+                identifier: 7,
+                kind: "math",
+                position: (640.0, 285.33334),
+                values: {"second": Float(2.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 8,
+                kind: "image_texture",
+                position: (0.0, 398.33334),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"1635c70fcc6327b17d62dae2ab3cc8f9",path:"sets/6_lightwood_inlaywood_middle_east/board_cell_data.png"))),
+            ),
+            (
+                identifier: 9,
+                kind: "separate_color",
+                position: (320.0, 326.33337),
+            ),
+            (
+                identifier: 10,
+                kind: "image_texture",
+                position: (960.0, 372.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"ece9bc4b2c8de766dcb4d4edeba811ba",path:"sets/6_lightwood_inlaywood_middle_east/board_cell_orm.png"))),
+            ),
+            (
+                identifier: 11,
+                kind: "separate_color",
+                position: (1280.0, 294.0),
+            ),
+            (
+                identifier: 12,
+                kind: "normal_map",
+                position: (1280.0, 714.6666),
+                values: {"strength": Float(1.0)},
+            ),
+            (
+                identifier: 13,
+                kind: "image_texture",
+                position: (960.0, 738.6666),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"91af037efd9176da53b554741aab1066",path:"sets/6_lightwood_inlaywood_middle_east/board_cell_normal.png"))),
+            ),
+            (
+                identifier: 14,
+                kind: "node_group_call",
+                position: (680.0, 55.00002),
+                call: Some((node_group: "526b7349db05c2fe80bf40757246bd04", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_30", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 15,
+                kind: "node_group_call",
+                position: (1576.6666, 920.00006),
+                call: Some((node_group: "0d074e44304e2d054d9e8708476e34d7", definition: (kind: "node_group_call", category: "Node Group", inputs: [], outputs: [(identifier: "output_7", label: "Opacity Mask", port_type: Float), (identifier: "output_8", label: "Glow", port_type: Float)], settings: [], role: Call))),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 3, port: "first"),
+            ),
+            (
+                from: (node: 8, port: "color"),
+                to: (node: 9, port: "color"),
+            ),
+            (
+                from: (node: 9, port: "green"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 5, port: "scale"),
+            ),
+            (
+                from: (node: 5, port: "vector"),
+                to: (node: 3, port: "second"),
+            ),
+            (
+                from: (node: 9, port: "red"),
+                to: (node: 3, port: "factor"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 10, port: "color"),
+                to: (node: 11, port: "color"),
+            ),
+            (
+                from: (node: 11, port: "blue"),
+                to: (node: 2, port: "base_metalness"),
+            ),
+            (
+                from: (node: 11, port: "green"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+            (
+                from: (node: 13, port: "color"),
+                to: (node: 12, port: "color"),
+            ),
+            (
+                from: (node: 12, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 14, port: "output_30"),
+                to: (node: 5, port: "first"),
+            ),
+            (
+                from: (node: 15, port: "output_7"),
+                to: (node: 1, port: "opacity_mask"),
+            ),
+            (
+                from: (node: 15, port: "output_8"),
+                to: (node: 2, port: "emission_luminance"),
+            ),
+        ],
+        next_identifier: 16,
+    ),
+)

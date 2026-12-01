@@ -1,0 +1,58 @@
+(
+    identifier: "0d074e44304e2d054d9e8708476e34d7",
+    version: 1,
+    format: "surface_shading_node_group",
+    graph: (
+        nodes: [
+            (
+                identifier: 4,
+                kind: "spread",
+                position: (-510.0, 113.0),
+            ),
+            (
+                identifier: 5,
+                kind: "map_range",
+                position: (-190.0, 226.0),
+                values: {"from_maximum": Float(0.0), "from_minimum": Float(-0.35), "to_maximum": Float(40000.0)},
+                settings: {"interpolation": "smoothstep"},
+            ),
+            (
+                identifier: 6,
+                kind: "map_range",
+                position: (-190.0, 0.0),
+                values: {"from_maximum": Float(0.0), "from_minimum": Float(-0.03), "to_maximum": Float(0.0), "to_minimum": Float(1.0)},
+            ),
+            (
+                identifier: 7,
+                kind: "node_group_output_float",
+                position: (130.0, 0.0),
+                name: Some("Opacity Mask"),
+            ),
+            (
+                identifier: 8,
+                kind: "node_group_output_float",
+                position: (130.0, 226.0),
+                name: Some("Glow"),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 4, port: "age"),
+                to: (node: 6, port: "value"),
+            ),
+            (
+                from: (node: 4, port: "age"),
+                to: (node: 5, port: "value"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 7, port: "value"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 8, port: "value"),
+            ),
+        ],
+        next_identifier: 9,
+    ),
+)

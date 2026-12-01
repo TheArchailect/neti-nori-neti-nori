@@ -1,0 +1,122 @@
+(
+    identifier: "67777c3d654d7151ef70ff2e5c24d8bd",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (100.32916, 0.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (-219.67084, 0.0),
+            ),
+            (
+                identifier: 3,
+                kind: "image_texture",
+                position: (-539.67084, 19.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"d97fbc53c7ea3e15d40291daca3978b5",path:"environment/terrain/swamp_soil/Mossy_Riverbed_vi2iehemw_1K_BaseColor.jpg"))),
+            ),
+            (
+                identifier: 4,
+                kind: "image_texture",
+                position: (-859.67084, 576.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"111fb6cf0954cd7a0ff9dfc9ace1b1f6",path:"environment/terrain/swamp_soil/Mossy_Riverbed_vi2iehemw_1K_Normal.jpg"))),
+            ),
+            (
+                identifier: 5,
+                kind: "normal_map",
+                position: (-570.0, 650.0),
+                values: {"strength": Float(1.5)},
+                settings: {"convention": "green_up"},
+            ),
+            (
+                identifier: 6,
+                kind: "image_texture",
+                position: (-859.67084, 269.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"bf3a4dbd8711c01310bb0209972cbcd9",path:"environment/terrain/swamp_soil/Mossy_Riverbed_vi2iehemw_1K_Roughness.jpg"))),
+            ),
+            (
+                identifier: 7,
+                kind: "separate_xyz",
+                position: (-580.00006, 269.0),
+            ),
+            (
+                identifier: 9,
+                kind: "node_group_call",
+                position: (-1310.0, 19.0),
+                values: {"input_1": Float(0.1)},
+                call: Some((node_group: "77f975ee8b140cda2bb2b6b83c68d986", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_1", label: "Tiling", port_type: Float, default: Float(2.0), range: (0.0, 1.0))], outputs: [(identifier: "output_4", label: "UV", port_type: Vector3)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 10,
+                kind: "image_texture",
+                position: (-890.0, 819.99994),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"889b516787508135aef568b177b92f73",path:"environment/terrain/swamp_soil/Mossy_Riverbed_vi2iehemw_1K_Specular.jpg"))),
+            ),
+            (
+                identifier: 11,
+                kind: "separate_xyz",
+                position: (-520.0, 800.0),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 5, port: "color"),
+            ),
+            (
+                from: (node: 6, port: "color"),
+                to: (node: 7, port: "vector"),
+            ),
+            (
+                from: (node: 9, port: "output_4"),
+                to: (node: 3, port: "vector"),
+            ),
+            (
+                from: (node: 9, port: "output_4"),
+                to: (node: 6, port: "vector"),
+            ),
+            (
+                from: (node: 7, port: "x"),
+                to: (node: 2, port: "base_diffuse_roughness"),
+            ),
+            (
+                from: (node: 10, port: "color"),
+                to: (node: 11, port: "vector"),
+            ),
+            (
+                from: (node: 9, port: "output_4"),
+                to: (node: 10, port: "vector"),
+            ),
+            (
+                from: (node: 9, port: "output_4"),
+                to: (node: 4, port: "vector"),
+            ),
+            (
+                from: (node: 5, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 7, port: "x"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+        ],
+        next_identifier: 12,
+    ),
+)

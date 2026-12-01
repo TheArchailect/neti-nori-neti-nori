@@ -1,0 +1,23 @@
+(
+    identifier: "cbfe9241b5a8ba6629a340073f5e7710",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "5b0b6991105bedf3",
+            name: Some("Tile"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "2663f3c6d46c88fa",
+            name: Some("tile"),
+            parent: Some("5b0b6991105bedf3"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"5ca9e190ef0370395f5ddd2f56c7a2f7",path:"sets/1_wood_pearl_bamboo_china/meshes.usdc/Tile/tile.mesh"),materials:[(identifier:"f3649960208cf32f3412579066c1f4e1",path:"sets/1_wood_pearl_bamboo_china/tile.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

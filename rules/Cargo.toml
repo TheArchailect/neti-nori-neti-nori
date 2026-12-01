@@ -1,0 +1,12 @@
+[package]
+name = "neti_nori_puzzle_rules"
+version = "0.1.0"
+edition = "2024"
+description = "The puzzle rules of Neti-Nori Neti-Nori: Norinori on boards that change with every domino"
+
+[features]
+puzzle_set_generation = []
+
+[[bin]]
+name = "generate_puzzle_sets"
+required-features = ["puzzle_set_generation"]

@@ -1,0 +1,28 @@
+(
+    comment_boxes: [
+        (
+            identifier: 27,
+            title: "Mean flow",
+            position: (-549.5099, -527.8756),
+            size: (1540.0, 420.06033),
+            tint: 1,
+        ),
+        (
+            identifier: 28,
+            title: "Squalls",
+            position: (-483.32147, 264.81696),
+            size: (900.0, 440.0),
+            tint: 3,
+        ),
+        (
+            identifier: 29,
+            title: "Strength",
+            position: (662.15485, -51.033447),
+            size: (1220.0, 530.0),
+            tint: 5,
+        ),
+    ],
+    display: Some([
+        34,
+    ]),
+)

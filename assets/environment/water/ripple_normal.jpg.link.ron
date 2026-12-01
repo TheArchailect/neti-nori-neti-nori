@@ -1,0 +1,10 @@
+(
+    identifier: "787b1095b11bc2e63cc6ec7d1e0b4823",
+    source: "library:textures/water_ripple_normals/ripple_normal.jpg",
+    fingerprint: (
+        path: "textures/water_ripple_normals/ripple_normal.jpg",
+        byte_length: 225604,
+        modified_nanoseconds: 1794832676350438331,
+        content_digest: "7f13c9c37907a55d565353b89b5cbd97873b2e053ed9d61c519907815ba7dfc5",
+    ),
+)

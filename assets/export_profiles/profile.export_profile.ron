@@ -1,0 +1,7 @@
+(
+    identifier: "2968c2e46606a17c53de741c6cc4d83d",
+    name: "Linux",
+    platform: linux,
+    configuration: shipping,
+    output_folder: "/home/archailect/dev/projects/neti-nori-neti-nori/target/deployment",
+)

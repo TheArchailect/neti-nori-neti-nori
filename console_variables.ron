@@ -1,0 +1,13 @@
+{
+    "render.bloom.levels": "8",
+    "render.bloom.strength": "0.1",
+    "render.foliage.records_per_pixel": "0.085",
+    "render.material_texture_resolution": "512",
+    "render.pixel_budget": "0.5",
+    "render.pixel_ratio_limit": "1.5",
+    "render.resolution_scale": "0.45",
+    "render.shadow.spot_resolution": "512",
+    "render.temporal.enabled": "false",
+    "render.temporal.upscaling": "true",
+    "render.traced_reflections": "false",
+}

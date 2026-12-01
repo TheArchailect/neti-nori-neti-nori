@@ -1,0 +1,71 @@
+(
+    identifier: "6a9edb6cc0577a7390c6d99522fac66b",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 2,
+                kind: "make_vector",
+                position: (6.8181815, 882.09094),
+            ),
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (326.81818, 882.09094),
+                values: {"duration": Number(0.28)},
+            ),
+            (
+                identifier: 4,
+                kind: "progress",
+                position: (6.8181815, -149.90909),
+                values: {"duration": Number(0.1)},
+            ),
+            (
+                identifier: 5,
+                kind: "ease",
+                position: (6.8181815, 60.09091),
+                settings: {"curve": "in"},
+            ),
+            (
+                identifier: 6,
+                kind: "remap",
+                position: (6.8181815, 270.0909),
+                values: {"to_maximum": Number(0.8)},
+            ),
+            (
+                identifier: 7,
+                kind: "remap",
+                position: (6.8181815, 576.09094),
+                values: {"to_maximum": Number(0.0), "to_minimum": Number(1.0)},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 4, port: "progress"),
+                to: (node: 5, port: "value"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 6, port: "value"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 7, port: "value"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 2, port: "y"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 3, port: "scale"),
+            ),
+        ],
+        next_identifier: 8,
+    ),
+)

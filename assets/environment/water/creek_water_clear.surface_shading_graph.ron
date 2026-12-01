@@ -1,0 +1,206 @@
+(
+    identifier: "724c6c01ee046b0410c87f727a1641d6",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (1830.7825, -100.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (1510.7825, -100.0),
+                values: {"base_weight": Float(0.0), "coat_index_of_refraction": Float(1.8), "specular_index_of_refraction": Float(1.8), "specular_roughness": Float(0.15), "transmission_depth": Float(0.8), "transmission_weight": Float(1.0)},
+                settings: {"geometry_thin_walled": "off"},
+            ),
+            (
+                identifier: 3,
+                kind: "attribute",
+                position: (230.78247, 661.0),
+                settings: {"name": "water.flow"},
+            ),
+            (
+                identifier: 4,
+                kind: "node_group_call",
+                position: (-1370.0, 510.0),
+                values: {"input_29": Float(8.0), "input_30": Float(1.8), "input_31": Float(0.4)},
+                call: Some((node_group: "a59ab544afa482f28d9197a778112063", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_31", label: "Strength", port_type: Float, default: Float(1.0), range: (0.0, 1.0)), (identifier: "input_30", label: "Cycle", port_type: Float, default: Float(4.0), range: (0.0, 1.0)), (identifier: "input_29", label: "Tile Size", port_type: Float, default: Float(1.0), range: (0.0, 1.0))], outputs: [(identifier: "output_28", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 5,
+                kind: "node_group_call",
+                position: (-1369.2175, 687.0),
+                values: {"input_29": Float(1.85), "input_30": Float(1.1), "input_31": Float(0.5)},
+                call: Some((node_group: "a59ab544afa482f28d9197a778112063", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_31", label: "Strength", port_type: Float, default: Float(1.0), range: (0.0, 1.0)), (identifier: "input_30", label: "Cycle", port_type: Float, default: Float(4.0), range: (0.0, 1.0)), (identifier: "input_29", label: "Tile Size", port_type: Float, default: Float(1.0), range: (0.0, 1.0))], outputs: [(identifier: "output_28", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 6,
+                kind: "node_group_call",
+                position: (-1049.2175, 716.0),
+                values: {"input_29": Float(2.0), "input_30": Float(0.8), "input_31": Float(0.6)},
+                call: Some((node_group: "007b23c39f9bb3a3d3825ad3f54d25df", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_31", label: "Strength", port_type: Float, default: Float(1.0), range: (0.0, 1.0)), (identifier: "input_30", label: "Cycle", port_type: Float, default: Float(4.0), range: (0.0, 1.0)), (identifier: "input_29", label: "Tile Size", port_type: Float, default: Float(1.0), range: (0.0, 1.0))], outputs: [(identifier: "output_28", label: "Color", port_type: Color)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 7,
+                kind: "vector_math",
+                position: (550.7825, 613.0),
+                settings: {"operation": "length"},
+            ),
+            (
+                identifier: 8,
+                kind: "node_group_call",
+                position: (-1049.2175, 562.0),
+                call: Some((node_group: "f70fe24c0337c2ba6ab5d9b3ceafb959", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_40", label: "Base", port_type: Color, default: Vector3((0.5, 0.5, 1.0)), range: (0.0, 1.0)), (identifier: "input_39", label: "Detail", port_type: Color, default: Vector3((0.5, 0.5, 1.0)), range: (0.0, 1.0))], outputs: [(identifier: "output_41", label: "Color", port_type: Vector3)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 9,
+                kind: "map_range",
+                position: (870.7825, 589.0),
+                values: {"from_maximum": Float(0.5), "to_maximum": Float(1.3), "to_minimum": Float(0.55)},
+            ),
+            (
+                identifier: 10,
+                kind: "node_group_call",
+                position: (-729.2175, 603.0),
+                call: Some((node_group: "f70fe24c0337c2ba6ab5d9b3ceafb959", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_40", label: "Base", port_type: Color, default: Vector3((0.5, 0.5, 1.0)), range: (0.0, 1.0)), (identifier: "input_39", label: "Detail", port_type: Color, default: Vector3((0.5, 0.5, 1.0)), range: (0.0, 1.0))], outputs: [(identifier: "output_41", label: "Color", port_type: Vector3)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 11,
+                kind: "vector_math",
+                position: (-409.21753, 555.0),
+                values: {"second": Vector3((2.0, 2.0, 2.0))},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 12,
+                kind: "vector_math",
+                position: (-89.21753, 507.0),
+                values: {"second": Vector3((1.0, 1.0, 1.0))},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 13,
+                kind: "vector_math",
+                position: (230.78247, 459.0),
+                settings: {"operation": "normalize"},
+            ),
+            (
+                identifier: 14,
+                kind: "vector_math",
+                position: (550.7825, 411.0),
+                values: {"second": Vector3((0.5, 0.5, 0.5))},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 15,
+                kind: "vector_math",
+                position: (870.7825, 387.0),
+                values: {"second": Vector3((0.5, 0.5, 0.5))},
+            ),
+            (
+                identifier: 16,
+                kind: "normal_map",
+                position: (1190.7825, 452.0),
+                settings: {"convention": "green_down"},
+            ),
+            (
+                identifier: 17,
+                kind: "combine_xyz",
+                position: (1190.0, 60.0),
+                values: {"x": Float(0.7), "y": Float(0.9), "z": Float(0.72)},
+            ),
+            (
+                identifier: 18,
+                kind: "combine_xyz",
+                position: (1190.7825, 253.0),
+                values: {"x": Float(0.06), "y": Float(0.12), "z": Float(0.05)},
+            ),
+            (
+                identifier: 35,
+                kind: "combine_xyz",
+                position: (1190.0, 640.00006),
+                values: {"x": Float(0.04), "y": Float(0.055), "z": Float(0.05)},
+            ),
+            (
+                identifier: 36,
+                kind: "combine_xyz",
+                position: (1060.0001, -150.0),
+                values: {"x": Float(0.6), "y": Float(0.76), "z": Float(0.72)},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 3, port: "value"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 9, port: "value"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 16, port: "strength"),
+            ),
+            (
+                from: (node: 4, port: "output_28"),
+                to: (node: 8, port: "input_40"),
+            ),
+            (
+                from: (node: 5, port: "output_28"),
+                to: (node: 8, port: "input_39"),
+            ),
+            (
+                from: (node: 8, port: "output_41"),
+                to: (node: 10, port: "input_40"),
+            ),
+            (
+                from: (node: 6, port: "output_28"),
+                to: (node: 10, port: "input_39"),
+            ),
+            (
+                from: (node: 10, port: "output_41"),
+                to: (node: 11, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "vector"),
+                to: (node: 12, port: "first"),
+            ),
+            (
+                from: (node: 12, port: "vector"),
+                to: (node: 13, port: "first"),
+            ),
+            (
+                from: (node: 13, port: "vector"),
+                to: (node: 14, port: "first"),
+            ),
+            (
+                from: (node: 14, port: "vector"),
+                to: (node: 15, port: "first"),
+            ),
+            (
+                from: (node: 15, port: "vector"),
+                to: (node: 16, port: "color"),
+            ),
+            (
+                from: (node: 16, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+            (
+                from: (node: 36, port: "vector"),
+                to: (node: 2, port: "transmission_color"),
+            ),
+            (
+                from: (node: 35, port: "vector"),
+                to: (node: 2, port: "transmission_scatter"),
+            ),
+        ],
+        next_identifier: 37,
+    ),
+)

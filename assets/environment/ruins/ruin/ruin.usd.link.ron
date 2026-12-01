@@ -1,0 +1,10 @@
+(
+    identifier: "42a8e5b2fdc0ba65c396dcc2932a8782",
+    source: "library:usd/ruin/ruin.usd",
+    fingerprint: (
+        path: "usd/ruin/ruin.usd",
+        byte_length: 278,
+        modified_nanoseconds: 1795862594860749307,
+        content_digest: "7c7b651c2b85db059b8a6c3371ebe6848cfc5222501be548acc788fd59244234",
+    ),
+)

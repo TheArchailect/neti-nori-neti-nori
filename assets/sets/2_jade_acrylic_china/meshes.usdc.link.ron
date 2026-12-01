@@ -1,0 +1,10 @@
+(
+    identifier: "bdec3e508ccd3138f0658d702632ffb0",
+    source: "library:usd/board_parts/2/2_board_jade_tile_acrylic_china.usdc",
+    fingerprint: (
+        path: "usd/board_parts/2/2_board_jade_tile_acrylic_china.usdc",
+        byte_length: 693,
+        modified_nanoseconds: 1795608116084324719,
+        content_digest: "69d4bd4520d4e847778afd21dec23a310a4062a7d643dbda9e7b0c9af60e4603",
+    ),
+)

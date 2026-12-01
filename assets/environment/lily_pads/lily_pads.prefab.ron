@@ -1,0 +1,89 @@
+(
+    identifier: "efb6fbc64f5b7b15d123ceef197bd404",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "ade58d2c3bba196a",
+            name: Some("lily_pads"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "cb4248235e2c12b8",
+            name: Some("lily_pad_1"),
+            parent: Some("ade58d2c3bba196a"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "placement_variant": (weight:1.0),
+            },
+        ),
+        (
+            identifier: "de3a5d1338245b94",
+            name: Some("mesh"),
+            parent: Some("cb4248235e2c12b8"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"54f074f9946a45a54161be2bc07aba5a",path:"environment/lily_pads/lily_pads.usd/lily_pads/lily_pad_1/mesh.mesh"),materials:[(identifier:"bb32ea17a4d32ddea83ed8b717e0b7b6",path:"environment/lily_pads/lily_pad.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "bfd737f215f0e480",
+            name: Some("lily_pad_2"),
+            parent: Some("ade58d2c3bba196a"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "placement_variant": (weight:0.5),
+            },
+        ),
+        (
+            identifier: "9a038a6c9813d9e3",
+            name: Some("mesh"),
+            parent: Some("bfd737f215f0e480"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"1a6c4b0295fcf0bfc1c776b52b45113b",path:"environment/lily_pads/lily_pads.usd/lily_pads/lily_pad_2/mesh.mesh"),materials:[(identifier:"bb32ea17a4d32ddea83ed8b717e0b7b6",path:"environment/lily_pads/lily_pad.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "e4f4cb6a53091547",
+            name: Some("lily_pad_3"),
+            parent: Some("ade58d2c3bba196a"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "placement_variant": (weight:1.0),
+            },
+        ),
+        (
+            identifier: "1b5d8e669f958574",
+            name: Some("mesh"),
+            parent: Some("e4f4cb6a53091547"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"c989f70cb11d801243cf6c4eeb71fb09",path:"environment/lily_pads/lily_pads.usd/lily_pads/lily_pad_3/mesh.mesh"),materials:[(identifier:"bb32ea17a4d32ddea83ed8b717e0b7b6",path:"environment/lily_pads/lily_pad.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "c03efc07861eaf3e",
+            name: Some("lily_pad_4"),
+            parent: Some("ade58d2c3bba196a"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "placement_variant": (weight:0.1),
+            },
+        ),
+        (
+            identifier: "7deca335ad945a90",
+            name: Some("mesh"),
+            parent: Some("c03efc07861eaf3e"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"46789f7a43601d536b15c61a741c1289",path:"environment/lily_pads/lily_pads.usd/lily_pads/lily_pad_4/mesh.mesh"),materials:[(identifier:"bb32ea17a4d32ddea83ed8b717e0b7b6",path:"environment/lily_pads/lily_pad.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

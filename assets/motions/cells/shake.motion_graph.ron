@@ -1,0 +1,37 @@
+(
+    identifier: "00e7eec991de19d57d40daed3e7830a0",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 2,
+                kind: "make_vector",
+                position: (6.8181815, 108.09091),
+            ),
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (326.81818, 108.09091),
+                values: {"duration": Number(0.4)},
+            ),
+            (
+                identifier: 4,
+                kind: "oscillate",
+                position: (6.8181815, -149.90909),
+                values: {"amplitude": Number(0.07), "decay": Number(9.0), "frequency": Number(16.0)},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 2, port: "x"),
+            ),
+        ],
+        next_identifier: 5,
+    ),
+)

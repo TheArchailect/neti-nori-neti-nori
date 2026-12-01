@@ -1,0 +1,23 @@
+(
+    identifier: "5783a40d26934ec58111763bd4580c00",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "3b5b2ae414698751",
+            name: Some("Marker2"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "94fa4ee4f99f7c09",
+            name: Some("mesh_0"),
+            parent: Some("3b5b2ae414698751"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"f115e6b2e134e7e1b6113d844240bd34",path:"board/mark/mark.usd/Marker2/mesh_0.mesh"),materials:[(identifier:"72633d32efba39bc572cb4aa2aa979c5",path:"board/mark/mark.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.5,1.5,1.5)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

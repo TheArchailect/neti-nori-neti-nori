@@ -1,0 +1,26 @@
+(
+    identifier: "8e6fa015a22fa68476dd939f342e7807",
+    species: "osmunda regalis",
+    variants: [
+        (
+            name: "1",
+            source: "environment/foliage/osmunda_regalis/osmunda_regalis_1.usd",
+        ),
+        (
+            name: "2",
+            source: "environment/foliage/osmunda_regalis/osmunda_regalis_2.usd",
+        ),
+    ],
+    settings: (
+        leaf_cluster_triangles: 4096,
+        wood_cluster_triangles: 65536,
+        coverage_calibration_texels: 16,
+        level_minimum_area_fraction: 0.9,
+        wood_chain_errors_meters: (0.0015, 0.004, 0.01),
+        aggregate_wind_groups: 16,
+        finest_brick_cell_meters: 0.015625,
+        attachment_pivot_tolerance_meters: 0.25,
+        rest_bind_tolerance: 0.002,
+    ),
+    representation_threshold_pixels: 1.0,
+)

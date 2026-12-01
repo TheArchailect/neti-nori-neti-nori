@@ -1,0 +1,17 @@
+(
+    identifier: "509cfec88adc51c7fb18b6bd24598ec6",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "a3df59a7f7882721",
+            name: Some("new prefab"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_cell_motions": (enter:(identifier:"f46005fccc5dbfa4bd1dbfd9b9c0539d",path:"motions/cells/enter.motion_graph.ron"),hover:(identifier:"7cb256decdf97f4a29cab8ee6df948ed",path:"motions/cells/hover.motion_graph.ron"),tile_hover:(identifier:"7cb256decdf97f4a29cab8ee6df948ed",path:"motions/cells/hover.motion_graph.ron"),place:(identifier:"5c811882b665a27f87d52630eb96db2d",path:"motions/cells/place.motion_graph.ron"),lift:(identifier:"6a9edb6cc0577a7390c6d99522fac66b",path:"motions/cells/lift.motion_graph.ron"),domino:"",shake:(identifier:"00e7eec991de19d57d40daed3e7830a0",path:"motions/cells/shake.motion_graph.ron"),complete:(identifier:"9aa2603ad269a4f7b31f775e3aeff160",path:"motions/cells/complete.motion_graph.ron"),mark_place:(identifier:"5c811882b665a27f87d52630eb96db2d",path:"motions/cells/place.motion_graph.ron"),mark_lift:(identifier:"6a9edb6cc0577a7390c6d99522fac66b",path:"motions/cells/lift.motion_graph.ron")),
+                "neti_nori_set_effects": (domino:""),
+                "neti_nori_set_sound": (material:Some("lightwood_inlaywood_me")),
+                "neti_nori_set_look": (board_cells:[(identifier:"d91993ed674c649edc58914149c7ce2e",path:"sets/6_lightwood_inlaywood_middle_east/board_cell.prefab.ron")],stamp_width:0,board_cell_turns:[],tile:(identifier:"4712fe532f9b5b1d981ef586da15bcfc",path:"sets/6_lightwood_inlaywood_middle_east/tile.prefab.ron"),tile_height:0.133,flip:(identifier:"7131d1336dd7c87832588f1b714c7f8d",path:"motions/flips/tile_flip_fold.motion_parameter_overrides.ron"),flip_beats:(count:12,interval:0.035),flip_spreads:[Sweep,Diagonal,Clock]),
+            },
+        ),
+    ],
+)

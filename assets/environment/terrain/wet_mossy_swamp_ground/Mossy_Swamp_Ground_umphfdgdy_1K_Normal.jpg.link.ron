@@ -1,0 +1,10 @@
+(
+    identifier: "85a8dc04ded4315e2179c997f7c16e1c",
+    source: "library:textures/mossy_swamp_ground_umphfdgdy_1k/Mossy_Swamp_Ground_umphfdgdy_1K_Normal.jpg",
+    fingerprint: (
+        path: "textures/mossy_swamp_ground_umphfdgdy_1k/Mossy_Swamp_Ground_umphfdgdy_1K_Normal.jpg",
+        byte_length: 2521111,
+        modified_nanoseconds: 1727867828000000000,
+        content_digest: "3792f18d19d987182bcf5e20d8861d8747441028f4e587a718e169bdb15d438b",
+    ),
+)

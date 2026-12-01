@@ -1,0 +1,103 @@
+(
+    identifier: "c09e9f8b8e66ad026f3996eb94a53978",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (1050.0, 90.0),
+                values: {"duration": Number(0.9)},
+            ),
+            (
+                identifier: 9,
+                kind: "motion_parameter_number",
+                position: (-224.51512, -86.51513),
+                name: Some("order"),
+            ),
+            (
+                identifier: 10,
+                kind: "remap",
+                position: (31.21851, -86.51513),
+                values: {"to_maximum": Number(0.0), "to_minimum": Number(0.1)},
+            ),
+            (
+                identifier: 11,
+                kind: "remap",
+                position: (31.21851, 133.75179),
+                values: {"to_maximum": Number(0.14), "to_minimum": Number(0.03)},
+            ),
+            (
+                identifier: 12,
+                kind: "arc",
+                position: (286.95215, -86.51513),
+                values: {"span": Number(0.2)},
+            ),
+            (
+                identifier: 13,
+                kind: "oscillate",
+                position: (286.95215, 60.95171),
+                values: {"amplitude": Number(7.0), "decay": Number(7.0), "frequency": Number(4.5)},
+            ),
+            (
+                identifier: 14,
+                kind: "make_vector",
+                position: (542.6858, -86.51513),
+            ),
+            (
+                identifier: 15,
+                kind: "delay_vector",
+                position: (798.4194, -86.51513),
+            ),
+            (
+                identifier: 16,
+                kind: "delay",
+                position: (798.4194, 60.95171),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 10, port: "value"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 11, port: "value"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 12, port: "height"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 14, port: "y"),
+            ),
+            (
+                from: (node: 14, port: "value"),
+                to: (node: 15, port: "value"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 15, port: "seconds"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 16, port: "value"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 16, port: "seconds"),
+            ),
+            (
+                from: (node: 15, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 16, port: "value"),
+                to: (node: 3, port: "rotation_angle"),
+            ),
+        ],
+        next_identifier: 17,
+    ),
+)

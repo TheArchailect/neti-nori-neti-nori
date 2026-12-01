@@ -1,0 +1,71 @@
+(
+    identifier: "f70fe24c0337c2ba6ab5d9b3ceafb959",
+    version: 1,
+    format: "surface_shading_node_group",
+    graph: (
+        nodes: [
+            (
+                identifier: 36,
+                kind: "vector_math",
+                position: (1760.0, 318.0),
+                values: {"second": Vector3((0.5, 0.5, 0.5))},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 37,
+                kind: "vector_math",
+                position: (2080.0, 270.0),
+                values: {"second": Vector3((1.0, 1.0, 0.0))},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 38,
+                kind: "vector_math",
+                position: (2400.0, 145.0),
+            ),
+            (
+                identifier: 39,
+                kind: "node_group_input_color",
+                position: (1440.0, 366.0),
+                values: {"default": Vector3((0.5, 0.5, 1.0))},
+                name: Some("Detail"),
+            ),
+            (
+                identifier: 40,
+                kind: "node_group_input_color",
+                position: (2080.0, 140.0),
+                values: {"default": Vector3((0.5, 0.5, 1.0))},
+                name: Some("Base"),
+            ),
+            (
+                identifier: 41,
+                kind: "node_group_output_vector",
+                position: (2720.0, 145.0),
+                name: Some("Color"),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 36, port: "vector"),
+                to: (node: 37, port: "first"),
+            ),
+            (
+                from: (node: 37, port: "vector"),
+                to: (node: 38, port: "second"),
+            ),
+            (
+                from: (node: 39, port: "value"),
+                to: (node: 36, port: "first"),
+            ),
+            (
+                from: (node: 40, port: "value"),
+                to: (node: 38, port: "first"),
+            ),
+            (
+                from: (node: 38, port: "vector"),
+                to: (node: 41, port: "value"),
+            ),
+        ],
+        next_identifier: 42,
+    ),
+)

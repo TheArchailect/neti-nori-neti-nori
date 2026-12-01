@@ -1,0 +1,10 @@
+(
+    identifier: "2cd1f384562e3bbbe21d225c0c18f63c",
+    source: "library:usd/ruin/textures/ruin_masonry_4_roughness.png",
+    fingerprint: (
+        path: "usd/ruin/textures/ruin_masonry_4_roughness.png",
+        byte_length: 7878451,
+        modified_nanoseconds: 1795862779459241726,
+        content_digest: "e703135c52de8208b48afeeab6d34e5a8e930e1e3fc80fb0683052639ac32833",
+    ),
+)

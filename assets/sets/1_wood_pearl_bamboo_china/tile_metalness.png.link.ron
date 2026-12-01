@@ -1,0 +1,10 @@
+(
+    identifier: "f2a1352453a688961fc730c9ae8e39dc",
+    source: "library:textures/norinori/1_board_wood_tile_pearlbamboo_china/tile_metalness.png",
+    fingerprint: (
+        path: "textures/norinori/1_board_wood_tile_pearlbamboo_china/tile_metalness.png",
+        byte_length: 1201,
+        modified_nanoseconds: 1795608107223462373,
+        content_digest: "03d2d2018906164460411808d75f585905e75ba2ca631d0057dd807221fc1fc3",
+    ),
+)

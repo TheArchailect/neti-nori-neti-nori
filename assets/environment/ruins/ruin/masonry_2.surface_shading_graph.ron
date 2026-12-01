@@ -1,0 +1,78 @@
+(
+    identifier: "22b5fd330ed8359e07956ccd15d001d9",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (960.0, 0.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (640.0, 0.0),
+                values: {"base_color": Vector3((1.0, 1.0, 1.0)), "base_diffuse_roughness": Float(0.0), "base_metalness": Float(0.0), "base_weight": Float(1.0), "coat_color": Vector3((1.0, 1.0, 1.0)), "coat_index_of_refraction": Float(1.600000023841858), "coat_roughness": Float(0.0), "coat_weight": Float(0.0), "emission_color": Vector3((1.0, 1.0, 1.0)), "emission_luminance": Float(0.0), "fuzz_color": Vector3((1.0, 1.0, 1.0)), "fuzz_roughness": Float(0.5), "fuzz_weight": Float(0.0), "specular_color": Vector3((1.0, 1.0, 1.0)), "specular_index_of_refraction": Float(1.5), "specular_roughness": Float(1.0), "specular_weight": Float(0.5), "transmission_color": Vector3((1.0, 1.0, 1.0)), "transmission_depth": Float(0.0), "transmission_weight": Float(0.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "image_texture",
+                position: (320.0, 19.0),
+                settings: {"encoding": "color"},
+                extra: (texture: Some((identifier:"ee8bacf60e5d9c4915dacedfa5632ac6",path:"environment/ruins/ruin/ruin_masonry_2_basecolor.png"))),
+            ),
+            (
+                identifier: 4,
+                kind: "image_texture",
+                position: (0.0, 269.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"31b922d8770eadeeec94fe9591a8c4a9",path:"environment/ruins/ruin/ruin_masonry_2_roughness.png"))),
+            ),
+            (
+                identifier: 5,
+                kind: "separate_color",
+                position: (320.0, 197.0),
+            ),
+            (
+                identifier: 6,
+                kind: "image_texture",
+                position: (0.0, 576.0),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"7845b15d55071c0fbe8284ad86f35b0f",path:"environment/ruins/ruin/ruin_masonry_2_normal.png"))),
+            ),
+            (
+                identifier: 7,
+                kind: "normal_map",
+                position: (320.0, 552.0),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 3, port: "color"),
+                to: (node: 2, port: "base_color"),
+            ),
+            (
+                from: (node: 4, port: "color"),
+                to: (node: 5, port: "color"),
+            ),
+            (
+                from: (node: 5, port: "red"),
+                to: (node: 2, port: "specular_roughness"),
+            ),
+            (
+                from: (node: 6, port: "color"),
+                to: (node: 7, port: "color"),
+            ),
+            (
+                from: (node: 7, port: "normal"),
+                to: (node: 2, port: "geometry_normal"),
+            ),
+        ],
+        next_identifier: 8,
+    ),
+)

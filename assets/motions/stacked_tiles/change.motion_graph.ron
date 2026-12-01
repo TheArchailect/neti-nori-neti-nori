@@ -1,0 +1,379 @@
+(
+    identifier: "c2dfdc14010b4186bbc88a146eea23f2",
+    version: 1,
+    format: "motion_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 3,
+                kind: "motion_output",
+                position: (1820.0, 90.0),
+                values: {"rotation_axis": Vector((1.0, 0.0, 0.0))},
+            ),
+            (
+                identifier: 4,
+                kind: "motion_parameter_number",
+                position: (-224.51512, -86.51513),
+                name: Some("order"),
+            ),
+            (
+                identifier: 5,
+                kind: "motion_parameter_number",
+                position: (-224.51512, 36.685017),
+                name: Some("stack_position"),
+            ),
+            (
+                identifier: 6,
+                kind: "motion_parameter_number",
+                position: (-224.51512, 159.88516),
+                name: Some("tiles_beneath"),
+            ),
+            (
+                identifier: 7,
+                kind: "multiply",
+                position: (31.21851, -86.51513),
+                values: {"second": Number(0.15)},
+            ),
+            (
+                identifier: 8,
+                kind: "multiply",
+                position: (31.21851, 60.95171),
+                values: {"second": Number(0.06)},
+            ),
+            (
+                identifier: 9,
+                kind: "remap",
+                position: (31.21851, 208.41855),
+                values: {"to_maximum": Number(0.72), "to_minimum": Number(0.5)},
+            ),
+            (
+                identifier: 10,
+                kind: "remap",
+                position: (31.21851, 428.68546),
+                values: {"to_maximum": Number(1.2), "to_minimum": Number(0.4)},
+            ),
+            (
+                identifier: 11,
+                kind: "multiply",
+                position: (31.21851, 648.95233),
+                values: {"second": Number(0.12)},
+            ),
+            (
+                identifier: 12,
+                kind: "add",
+                position: (286.95215, -86.51513),
+            ),
+            (
+                identifier: 13,
+                kind: "add",
+                position: (286.95215, 60.95171),
+            ),
+            (
+                identifier: 14,
+                kind: "arc",
+                position: (286.95215, 208.41855),
+                values: {"height": Number(0.35), "span": Number(0.14)},
+            ),
+            (
+                identifier: 15,
+                kind: "spring",
+                position: (286.95215, 355.88538),
+                values: {"damping": Number(11.0), "start": Number(0.5), "stiffness": Number(300.0)},
+            ),
+            (
+                identifier: 16,
+                kind: "add",
+                position: (286.95215, 551.88556),
+                values: {"second": Number(0.14)},
+            ),
+            (
+                identifier: 17,
+                kind: "progress",
+                position: (286.95215, 699.3524),
+            ),
+            (
+                identifier: 18,
+                kind: "arc",
+                position: (542.6858, -86.51513),
+            ),
+            (
+                identifier: 19,
+                kind: "remap",
+                position: (542.6858, 60.95171),
+                values: {"to_maximum": Number(0.0), "to_minimum": Number(1.0)},
+            ),
+            (
+                identifier: 20,
+                kind: "ease",
+                position: (542.6858, 281.21863),
+            ),
+            (
+                identifier: 21,
+                kind: "multiply",
+                position: (542.6858, 428.68546),
+                values: {"second": Number(0.33)},
+            ),
+            (
+                identifier: 22,
+                kind: "delay",
+                position: (798.4194, -86.51513),
+                values: {"seconds": Number(0.14)},
+            ),
+            (
+                identifier: 23,
+                kind: "sequence",
+                position: (798.4194, 60.95171),
+            ),
+            (
+                identifier: 24,
+                kind: "multiply",
+                position: (798.4194, 232.68524),
+                values: {"second": Number(360.0)},
+            ),
+            (
+                identifier: 25,
+                kind: "add",
+                position: (798.4194, 380.15207),
+                values: {"second": Number(0.14)},
+            ),
+            (
+                identifier: 26,
+                kind: "make_vector",
+                position: (1054.153, -86.51513),
+            ),
+            (
+                identifier: 27,
+                kind: "remap",
+                position: (1054.153, 85.21841),
+                values: {"to_minimum": Number(1.35)},
+            ),
+            (
+                identifier: 28,
+                kind: "delay",
+                position: (1054.153, 305.48532),
+                values: {"seconds": Number(0.14)},
+            ),
+            (
+                identifier: 29,
+                kind: "add",
+                position: (1054.153, 452.95215),
+            ),
+            (
+                identifier: 30,
+                kind: "add",
+                position: (1054.153, 600.41895),
+            ),
+            (
+                identifier: 31,
+                kind: "delay_vector",
+                position: (1309.8866, -86.51513),
+            ),
+            (
+                identifier: 32,
+                kind: "make_vector",
+                position: (1309.8866, 60.95171),
+            ),
+            (
+                identifier: 33,
+                kind: "delay",
+                position: (1309.8866, 232.68524),
+            ),
+            (
+                identifier: 34,
+                kind: "marker",
+                position: (1309.8866, 380.15207),
+                name: Some("reveal"),
+            ),
+            (
+                identifier: 35,
+                kind: "add",
+                position: (1309.8866, 503.35217),
+                values: {"second": Number(0.8)},
+            ),
+            (
+                identifier: 36,
+                kind: "delay_vector",
+                position: (1565.6202, -86.51513),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 7, port: "first"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 8, port: "first"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 9, port: "value"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 10, port: "value"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 11, port: "first"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 12, port: "first"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 12, port: "second"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 13, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 13, port: "second"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 16, port: "first"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 17, port: "duration"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 18, port: "span"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 18, port: "height"),
+            ),
+            (
+                from: (node: 14, port: "value"),
+                to: (node: 19, port: "value"),
+            ),
+            (
+                from: (node: 17, port: "progress"),
+                to: (node: 20, port: "value"),
+            ),
+            (
+                from: (node: 9, port: "value"),
+                to: (node: 21, port: "first"),
+            ),
+            (
+                from: (node: 18, port: "value"),
+                to: (node: 22, port: "value"),
+            ),
+            (
+                from: (node: 19, port: "value"),
+                to: (node: 23, port: "first"),
+            ),
+            (
+                from: (node: 15, port: "value"),
+                to: (node: 23, port: "second"),
+            ),
+            (
+                from: (node: 16, port: "value"),
+                to: (node: 23, port: "switch"),
+            ),
+            (
+                from: (node: 20, port: "value"),
+                to: (node: 24, port: "first"),
+            ),
+            (
+                from: (node: 21, port: "value"),
+                to: (node: 25, port: "first"),
+            ),
+            (
+                from: (node: 22, port: "value"),
+                to: (node: 26, port: "y"),
+            ),
+            (
+                from: (node: 23, port: "value"),
+                to: (node: 27, port: "value"),
+            ),
+            (
+                from: (node: 24, port: "value"),
+                to: (node: 28, port: "value"),
+            ),
+            (
+                from: (node: 25, port: "value"),
+                to: (node: 29, port: "first"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 29, port: "second"),
+            ),
+            (
+                from: (node: 16, port: "value"),
+                to: (node: 30, port: "first"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 30, port: "second"),
+            ),
+            (
+                from: (node: 26, port: "value"),
+                to: (node: 31, port: "value"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 31, port: "seconds"),
+            ),
+            (
+                from: (node: 27, port: "value"),
+                to: (node: 32, port: "x"),
+            ),
+            (
+                from: (node: 23, port: "value"),
+                to: (node: 32, port: "y"),
+            ),
+            (
+                from: (node: 27, port: "value"),
+                to: (node: 32, port: "z"),
+            ),
+            (
+                from: (node: 28, port: "value"),
+                to: (node: 33, port: "value"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 33, port: "seconds"),
+            ),
+            (
+                from: (node: 29, port: "value"),
+                to: (node: 34, port: "time"),
+            ),
+            (
+                from: (node: 30, port: "value"),
+                to: (node: 35, port: "first"),
+            ),
+            (
+                from: (node: 32, port: "value"),
+                to: (node: 36, port: "value"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 36, port: "seconds"),
+            ),
+            (
+                from: (node: 31, port: "value"),
+                to: (node: 3, port: "translation"),
+            ),
+            (
+                from: (node: 33, port: "value"),
+                to: (node: 3, port: "rotation_angle"),
+            ),
+            (
+                from: (node: 36, port: "value"),
+                to: (node: 3, port: "scale"),
+            ),
+            (
+                from: (node: 35, port: "value"),
+                to: (node: 3, port: "duration"),
+            ),
+        ],
+        next_identifier: 37,
+    ),
+)

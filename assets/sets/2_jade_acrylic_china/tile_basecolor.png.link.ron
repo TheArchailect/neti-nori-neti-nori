@@ -1,0 +1,10 @@
+(
+    identifier: "63f461c585d56d0601e168aea3234fb7",
+    source: "library:textures/norinori/2_board_jade_tile_acrylic_china/tile_basecolor.png",
+    fingerprint: (
+        path: "textures/norinori/2_board_jade_tile_acrylic_china/tile_basecolor.png",
+        byte_length: 884392,
+        modified_nanoseconds: 1795608111492396051,
+        content_digest: "8a312770f8a8d38f8e8a9539245478560a5e4e1a362bd6f874283ff950f6ca4a",
+    ),
+)

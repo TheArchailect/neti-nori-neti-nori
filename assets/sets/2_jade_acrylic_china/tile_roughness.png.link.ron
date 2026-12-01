@@ -1,0 +1,10 @@
+(
+    identifier: "1ae34da60db841e0ea6bb7f95f2a5d3d",
+    source: "library:textures/norinori/2_board_jade_tile_acrylic_china/tile_roughness.png",
+    fingerprint: (
+        path: "textures/norinori/2_board_jade_tile_acrylic_china/tile_roughness.png",
+        byte_length: 237149,
+        modified_nanoseconds: 1795608111772391701,
+        content_digest: "bb953193ee46e39bd515fa31964a349e19401a805eea6573390041f2aff3670c",
+    ),
+)

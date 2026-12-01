@@ -1,0 +1,10 @@
+(
+    identifier: "72e0ca0528ab7bda1cb6b060f73befce",
+    source: "library:textures/norinori/0_board_terracotta_tile_ceramic_spain/tile_metalness.png",
+    fingerprint: (
+        path: "textures/norinori/0_board_terracotta_tile_ceramic_spain/tile_metalness.png",
+        byte_length: 1201,
+        modified_nanoseconds: 1795608100237570926,
+        content_digest: "03d2d2018906164460411808d75f585905e75ba2ca631d0057dd807221fc1fc3",
+    ),
+)

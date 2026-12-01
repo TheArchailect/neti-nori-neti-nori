@@ -1,0 +1,302 @@
+(
+    identifier: "b220e1ba2c79546ad1a247c25a427232",
+    version: 1,
+    format: "environment_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "heading",
+                position: (1600.0, -241.81526),
+            ),
+            (
+                identifier: 2,
+                kind: "wind_output",
+                position: (1990.0, 90.0),
+            ),
+            (
+                identifier: 3,
+                kind: "number_parameter",
+                position: (430.4902, -481.87558),
+                values: {"value": Number(235.0)},
+                name: Some("Wind Heading"),
+                parameter_identifier: Some("51dc3d052909d4a8"),
+            ),
+            (
+                identifier: 4,
+                kind: "number_parameter",
+                position: (682.15485, 113.39111),
+                values: {"value": Number(25.0)},
+                name: Some("Wind Speed"),
+                parameter_identifier: Some("6757067c7455b6b7"),
+            ),
+            (
+                identifier: 5,
+                kind: "number_parameter",
+                position: (1322.1548, 148.96655),
+                values: {"value": Number(10.0)},
+                name: Some("Gust Strength"),
+                parameter_identifier: Some("6ebd856ca3526ffc"),
+            ),
+            (
+                identifier: 6,
+                kind: "number_parameter",
+                position: (1546.0708, 613.72156),
+                values: {"value": Number(6.2264214)},
+                name: Some("Gust Frequency"),
+                parameter_identifier: Some("efbecfd7b4429474"),
+            ),
+            (
+                identifier: 7,
+                kind: "number_parameter",
+                position: (1322.1548, 270.96655),
+                values: {"value": Number(3.468871)},
+                name: Some("Turbulence"),
+                parameter_identifier: Some("d2931ac707bc5af0"),
+            ),
+            (
+                identifier: 8,
+                kind: "number_parameter",
+                position: (1560.0, 510.0),
+                values: {"value": Number(5.528307)},
+                name: Some("Turbulence Scale"),
+                parameter_identifier: Some("26b7d551e46efb97"),
+            ),
+            (
+                identifier: 10,
+                kind: "number_parameter",
+                position: (709.99994, 670.0),
+                values: {"value": Number(1.0)},
+                name: Some("Rain"),
+                parameter_identifier: Some("dbf4eeac3a2fed3f"),
+            ),
+            (
+                identifier: 11,
+                kind: "number_parameter",
+                position: (-463.32147, 594.8173),
+                values: {"value": Number(300.0)},
+                name: Some("Squall Size"),
+                parameter_identifier: Some("32819bd1221c3dcf"),
+            ),
+            (
+                identifier: 12,
+                kind: "time",
+                position: (-529.5099, -349.3907),
+            ),
+            (
+                identifier: 13,
+                kind: "make_vector",
+                position: (-209.5098, -373.3907),
+            ),
+            (
+                identifier: 14,
+                kind: "noise",
+                position: (110.490234, -397.39072),
+                values: {"feature_size": Number(40.0), "seed": Number(3.0)},
+            ),
+            (
+                identifier: 15,
+                kind: "remap",
+                position: (430.4902, -351.87552),
+                values: {"to_maximum": Number(15.0), "to_minimum": Number(-15.0)},
+            ),
+            (
+                identifier: 16,
+                kind: "math",
+                position: (750.48987, -395.81528),
+                settings: {"operation": "add"},
+            ),
+            (
+                identifier: 17,
+                kind: "wind_travel",
+                position: (-463.32147, 464.81708),
+            ),
+            (
+                identifier: 18,
+                kind: "position",
+                position: (-463.32147, 310.81708),
+            ),
+            (
+                identifier: 19,
+                kind: "noise",
+                position: (-143.32147, 408.81708),
+                values: {"octaves": Number(2.0), "seed": Number(7.0)},
+            ),
+            (
+                identifier: 20,
+                kind: "remap",
+                position: (176.67862, 384.81714),
+                values: {"to_maximum": Number(1.45), "to_minimum": Number(0.55)},
+                settings: {"interpolation": "smoothstep"},
+            ),
+            (
+                identifier: 22,
+                kind: "math",
+                position: (750.48987, -241.81528),
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 24,
+                kind: "math",
+                position: (1642.1548, 247.5976),
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 34,
+                kind: "sun_and_sky_output",
+                position: (380.00003, 1180.0001),
+                values: {"illuminance": Number(100000.0), "sun_direction": Vector((-0.008, 0.732, 0.682))},
+            ),
+            (
+                identifier: 35,
+                kind: "remap",
+                position: (1050.0, -730.00006),
+                values: {"from_maximum": Number(22.0)},
+            ),
+            (
+                identifier: 36,
+                kind: "named_output",
+                position: (1396.5293, -756.6789),
+                name: Some("WindIntensity"),
+            ),
+            (
+                identifier: 38,
+                kind: "named_output",
+                position: (1109.1013, 679.1181),
+                name: Some("RainIntensity"),
+            ),
+            (
+                identifier: 39,
+                kind: "math",
+                position: (122.01103, 857.2323),
+                values: {"first": Number(1.0)},
+            ),
+            (
+                identifier: 40,
+                kind: "math",
+                position: (431.25082, 897.1342),
+                values: {"first": Number(1.0)},
+                settings: {"operation": "subtract"},
+            ),
+            (
+                identifier: 41,
+                kind: "number_parameter",
+                position: (-80.0, 1019.99994),
+                values: {"value": Number(0.45)},
+                name: Some("Squalls"),
+                parameter_identifier: Some("3754365e9829aefa"),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 1, port: "vector"),
+                to: (node: 2, port: "flow"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 2, port: "gust_frequency"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 2, port: "turbulence_scale"),
+            ),
+            (
+                from: (node: 12, port: "time"),
+                to: (node: 13, port: "x"),
+            ),
+            (
+                from: (node: 13, port: "vector"),
+                to: (node: 14, port: "position"),
+            ),
+            (
+                from: (node: 14, port: "value"),
+                to: (node: 15, port: "value"),
+            ),
+            (
+                from: (node: 3, port: "value"),
+                to: (node: 16, port: "first"),
+            ),
+            (
+                from: (node: 15, port: "value"),
+                to: (node: 16, port: "second"),
+            ),
+            (
+                from: (node: 16, port: "value"),
+                to: (node: 1, port: "degrees"),
+            ),
+            (
+                from: (node: 18, port: "position"),
+                to: (node: 19, port: "position"),
+            ),
+            (
+                from: (node: 17, port: "travel"),
+                to: (node: 19, port: "offset"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 19, port: "feature_size"),
+            ),
+            (
+                from: (node: 19, port: "value"),
+                to: (node: 20, port: "value"),
+            ),
+            (
+                from: (node: 20, port: "value"),
+                to: (node: 22, port: "second"),
+            ),
+            (
+                from: (node: 22, port: "value"),
+                to: (node: 1, port: "length"),
+            ),
+            (
+                from: (node: 7, port: "value"),
+                to: (node: 24, port: "first"),
+            ),
+            (
+                from: (node: 20, port: "value"),
+                to: (node: 24, port: "second"),
+            ),
+            (
+                from: (node: 24, port: "value"),
+                to: (node: 2, port: "turbulence"),
+            ),
+            (
+                from: (node: 22, port: "value"),
+                to: (node: 35, port: "value"),
+            ),
+            (
+                from: (node: 35, port: "value"),
+                to: (node: 36, port: "value"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 22, port: "first"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 38, port: "value"),
+            ),
+            (
+                from: (node: 39, port: "value"),
+                to: (node: 20, port: "to_maximum"),
+            ),
+            (
+                from: (node: 40, port: "value"),
+                to: (node: 20, port: "to_minimum"),
+            ),
+            (
+                from: (node: 41, port: "value"),
+                to: (node: 39, port: "second"),
+            ),
+            (
+                from: (node: 41, port: "value"),
+                to: (node: 40, port: "second"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 2, port: "gust_strength"),
+            ),
+        ],
+        next_identifier: 42,
+    ),
+)

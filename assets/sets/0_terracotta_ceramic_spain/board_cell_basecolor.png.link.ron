@@ -1,0 +1,10 @@
+(
+    identifier: "5f2240bad1a162ef4c9c3e9f270c3535",
+    source: "library:textures/norinori/0_board_terracotta_tile_ceramic_spain/board_basecolor.png",
+    fingerprint: (
+        path: "textures/norinori/0_board_terracotta_tile_ceramic_spain/board_basecolor.png",
+        byte_length: 1115987,
+        modified_nanoseconds: 1795608096619627155,
+        content_digest: "96b8b12a44069e43f58af987d94d6f57061442ffdd95cbb708577695629f9045",
+    ),
+)

@@ -1,0 +1,10 @@
+(
+    identifier: "3d78487fe90dcd70f0f37a5035f38b58",
+    source: "library:textures/norinori/4_board_clay_tile_paintedclay_greece/tile_metalness.png",
+    fingerprint: (
+        path: "textures/norinori/4_board_clay_tile_paintedclay_greece/tile_metalness.png",
+        byte_length: 1201,
+        modified_nanoseconds: 1795608124480194324,
+        content_digest: "03d2d2018906164460411808d75f585905e75ba2ca631d0057dd807221fc1fc3",
+    ),
+)

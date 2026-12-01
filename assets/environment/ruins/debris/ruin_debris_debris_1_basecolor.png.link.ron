@@ -1,0 +1,10 @@
+(
+    identifier: "b448ae2c9b0f58f5c36c27e94eb59fd9",
+    source: "library:usd/ruin_debris/textures/ruin_debris_debris_1_basecolor.png",
+    fingerprint: (
+        path: "usd/ruin_debris/textures/ruin_debris_debris_1_basecolor.png",
+        byte_length: 17983330,
+        modified_nanoseconds: 1795693258484178888,
+        content_digest: "3e8dafff2b66e815bf6cb506350a77118a0987ee941db88b16a51a41de8fc27c",
+    ),
+)

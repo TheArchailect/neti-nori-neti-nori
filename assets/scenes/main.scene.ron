@@ -1,0 +1,622 @@
+(
+    identifier: "331c4bed2eb338173ab0b2b38504ed64",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "01eb5f9da52095e0",
+            name: Some("Point light 10"),
+            components: {
+                "local_transform": (translation:(-6.1629086,6.1646123,-13.3258095),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:50000000.0,range:5.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "02ae5b210d008a63",
+            name: Some("Spot light"),
+            components: {
+                "local_transform": (translation:(-16.34988,21.342102,2.9329054),rotation:(-0.5200432,-0.3665833,0.3736214,0.6749658),scale:(1.0,1.0,1.0)),
+                "shadow_bounds": (bounds:(center:(15.711,-16.096,-4.522),size:(24.522,17.254,23.976),yaw_degrees:-1.7,lean:(-0.321,-0.256))),
+                "spot_light": (color:(0.2379,0.8761,0.9294),luminous_power_lumens:50000000.0,range:50.0,inner_cone_angle_radians:0.4292,outer_cone_angle_radians:0.8785,casts_shadows:true),
+            },
+        ),
+        (
+            identifier: "0303f4ae2499cca7",
+            name: Some("Point light 3"),
+            components: {
+                "local_transform": (translation:(3.993795,3.7551877,-14.79919),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:80000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "04549388da3aa34d",
+            name: Some("Stacks"),
+            components: {
+                "local_transform": (translation:(-4.302887,-0.07006836,-3.417389),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_stacked_tiles": (tile_prefab:(identifier:"3dd2259e805e72e64eff9571342c4aa8",path:"board/stacked_tile.prefab.ron"),largest_turn:8.0,largest_offset:0.02),
+            },
+        ),
+        (
+            identifier: "0a38a13056ef558f",
+            name: Some("Water"),
+            components: {
+                "local_transform": (translation:(-5.0,0.0,-5.0),rotation:(0.0,0.38268346,0.0,0.9238795),scale:(1.0,1.0,1.0)),
+                "water_solve": (half_extent:(32.0,32.0),inflows:[(edge:(from:(11.204574,-21.966785),to:(13.258666,-22.37711)),discharge:5.0),(edge:(from:(-2.0330884,-23.548376),to:(0.066826105,-23.587677)),discharge:5.0)],outflows:[(from:(-30.813402,30.447512),to:(-30.938211,20.273922)),(from:(-6.8391323,31.626047),to:(-8.311995,31.601103))],surge:0.05,material:(identifier:"724c6c01ee046b0410c87f727a1641d6",path:"environment/water/creek_water_clear.surface_shading_graph.ron"),caustics:(strength:0.2,size:2.55,speed:3.0),checkpoint:Some((identifier:"168550411c3947d63feb6891602c74b1",path:"scenes/main/0a38a13056ef558f.water_checkpoint"))),
+            },
+        ),
+        (
+            identifier: "0a7ea8672815b571",
+            name: Some("Game_Camera_Focus_Point"),
+            components: {
+                "local_transform": (translation:(-0.0768,8.7649,0.0125),rotation:(0.0,0.38268346,0.0,0.9238795),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "0e121a552e97ba46",
+            name: Some("Tile Stack 3"),
+            components: {
+                "local_transform": (translation:(-9.8,9.2,0.4),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_tile_stack": (),
+            },
+        ),
+        (
+            identifier: "0edb03ae7c1a6431",
+            name: Some("Sun"),
+            components: {
+                "directional_light": (color:(1.0,1.0,1.0),illuminance_lux:100000.0,casts_shadows:true,angular_diameter_radians:0.008726646),
+                "local_transform": (translation:(-13.575348,-0.000061035156,7.08667),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_flags": (display:false,bypass:false),
+            },
+        ),
+        (
+            identifier: "12e4177cd7e9ac28",
+            name: Some("Environment graph"),
+            components: {
+                "environment_graph": (graph:(identifier:"b220e1ba2c79546ad1a247c25a427232",path:"environment/weather/weather.environment_graph.ron")),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "1316eb22f3057856",
+            name: Some("Audio"),
+            components: {
+                "local_transform": (translation:(-3.1606445,0.56744385,-1.9231567),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_board_audio": (enter:(event:(identifier:"047192e9949f401dbfee2231f392ce74",path:"audio/niri_nori_niri_nori.fspro/Board/Enter.audio_event"),parameters:{}),place:(event:(identifier:"991d12643a6f4145b45c5555aac823de",path:"audio/niri_nori_niri_nori.fspro/Tile/Place.audio_event"),parameters:{}),lift:(event:(identifier:"3c8601ac316645b1ac21d926b80f35bd",path:"audio/niri_nori_niri_nori.fspro/Tile/Lift.audio_event"),parameters:{}),solved:(event:(identifier:"9fdc04ef35454edfb4b8adfd72e0a992",path:"audio/niri_nori_niri_nori.fspro/Board/Solve.audio_event"),parameters:{}),shift:(event:(identifier:"dceb6291baa444d5a23e560f5f0425e6",path:"audio/niri_nori_niri_nori.fspro/Board/Shift.audio_event"),parameters:{}),flip:(event:(identifier:"f1f08edaf9414950a3e8630ff6c2291b",path:"audio/niri_nori_niri_nori.fspro/Board/Flip.audio_event"),parameters:{}),hover:(event:(identifier:"6da2522ab07e49bd99369543a605c708",path:"audio/niri_nori_niri_nori.fspro/Tile/Hover.audio_event"),parameters:{}),invalid_move:(event:(identifier:"5a9647d7d3654656bc1e596fe31f58c7",path:"audio/niri_nori_niri_nori.fspro/Board/MoveRestricted.audio_event"),parameters:{}),mark_place:(event:(identifier:"76a2cee77d154f6a8767fc249ae14db6",path:"audio/niri_nori_niri_nori.fspro/Marker/Place.audio_event"),parameters:{}),mark_lift:(event:(identifier:"f27f424572be46e9ac5d69c99957219c",path:"audio/niri_nori_niri_nori.fspro/Marker/Lift.audio_event"),parameters:{})),
+                "neti_nori_weather_audio": (thunder:(event:(identifier:"6df92acf52bd45469e69f1d89f26944a",path:"audio/niri_nori_niri_nori.fspro/Ambience/Swamp/Thunder.audio_event"),parameters:{})),
+            },
+        ),
+        (
+            identifier: "2874bee866319c78",
+            name: Some("Point light 11"),
+            components: {
+                "local_transform": (translation:(4.773247,5.0561523,14.486479),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:50000000.0,range:20.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "40ae7bcedc664b88",
+            name: Some("Scatter"),
+            components: {
+                "foliage_scatter": (seed:0),
+            },
+        ),
+        (
+            identifier: "d78c003e41bbc77b",
+            name: Some("Taxodium"),
+            parent: Some("40ae7bcedc664b88"),
+            components: {
+                "foliage_layer": (painted:Some((identifier:"80fd5a5bbff0c2162f568bdcf18470c7",path:"scenes/main/d78c003e41bbc77b.scatter_layer.ron")),seed:8734895933668898578,rules:(plants:[(species:(identifier:"10ef060c7dfb21a0f6d32b5cb4856fd3",path:"environment/foliage/taxodium_distichum/taxodium_distichum.foliage_plant.ron"),weight:1.0)],density_per_square_meter:1.0,minimum_spacing:0.2,clearance_from_other_scatter_rules:0.0,scale_range:(0.8,1.2),yaw_range_degrees:360.0,tilt_range_degrees:0.0,normal_alignment:0.0,slope_range_degrees:(0.0,45.0),altitude_range:(-10000.0,10000.0),terrain_materials:[],grows_on_meshes:false,embed_depth:0.05,casts_shadows:true,blades:None)),
+            },
+        ),
+        (
+            identifier: "d2ff3fcf08867304",
+            name: Some("osmunda"),
+            parent: Some("40ae7bcedc664b88"),
+            components: {
+                "foliage_layer": (painted:Some((identifier:"9c6104a521895ea67aeccdd72aad0ce3",path:"scenes/main/d2ff3fcf08867304.scatter_layer.ron")),seed:17101808057614340922,rules:(plants:[(species:(identifier:"8e6fa015a22fa68476dd939f342e7807",path:"environment/foliage/osmunda_regalis/osmunda_regalis.foliage_plant.ron"),weight:1.0)],density_per_square_meter:1.0,minimum_spacing:0.2,clearance_from_other_scatter_rules:0.0,scale_range:(0.8,1.2),yaw_range_degrees:360.0,tilt_range_degrees:0.0,normal_alignment:0.0,slope_range_degrees:(0.0,65.0),altitude_range:(-10000.0,10000.0),terrain_materials:[],grows_on_meshes:false,embed_depth:0.05,casts_shadows:true,blades:None)),
+            },
+        ),
+        (
+            identifier: "4b7e1f47ba6c05ec",
+            name: Some("Empty"),
+            components: {
+                "area": (points:[(-0.583,4.656),(0.132,3.778),(1.694,9.619),(1.754,10.591),(2.052,12.26),(0.61,15.957),(-1.524,16.447),(-2.172,13.399),(-0.371,9.46)],rests_children:true),
+                "generator": (graph:(identifier:"adcfb184e6198d08a398d8d4b357d3dc",path:"environment/lily_pads/lily_pad_scatter.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "local_transform": (translation:(-15.949444,-0.704834,-14.354279),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "4f91fd8f15e22259",
+            name: Some("Point light 7"),
+            components: {
+                "local_transform": (translation:(-5.2263203,2.8539357,11.602398),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:40000000.0,range:5.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "54d1b2a64667e32e",
+            name: Some("Camera"),
+            components: {
+                "audio_listener": (active:true),
+                "camera": (view_width:30.0,order:0,active:true,exposure_compensation:0.0,view_scale:1.0,view_offset:(0.0,0.0)),
+                "framed_zoom": (closest_width:6.0,zoom_per_line:0.15,glide_seconds:0.12),
+                "keep_in_frame": (targets:["0a7ea8672815b571"],margin:14.0,glide_seconds:0.5),
+                "local_transform": (translation:(0.0,6.0,3.4641013),rotation:(-0.5,-0.0,-0.0,0.8660254),scale:(1.0,1.0,1.0)),
+                "look_at": (targets:["0a7ea8672815b571"]),
+                "move_with": (target:Some("0a7ea8672815b571")),
+            },
+        ),
+        (
+            identifier: "56a7f49855620a10",
+            name: Some("Point light 6"),
+            components: {
+                "local_transform": (translation:(13.047936,4.213683,-18.099453),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:80000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "57548d69b254f0b9",
+            name: Some("Tile Stack 2"),
+            components: {
+                "local_transform": (translation:(-9.9,9.75,-4.1801662),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "neti_nori_tile_stack": (),
+            },
+        ),
+        (
+            identifier: "5d26025a1fa87784",
+            name: Some("Lightning"),
+            components: {
+                "local_transform": (translation:(42.27373,27.550423,-42.495358),rotation:(0.86551017,0.2967279,0.4011023,-0.044292115),scale:(1.0,1.0,1.0)),
+                "shadow_bounds": (bounds:(center:(-45.27,-24.55,43.5),size:(42.0,10.0,42.0),yaw_degrees:0.0,lean:(2.123,-2.143))),
+                "spot_light": (color:(1.0,1.0,1.0),luminous_power_lumens:0.0,range:150.0,inner_cone_angle_radians:0.6873,outer_cone_angle_radians:0.7086,casts_shadows:true),
+            },
+        ),
+        (
+            identifier: "5eb0efe032868ee2",
+            name: Some("Empty"),
+            components: {
+                "area": (points:[(-15.517,-5.96),(-14.408,-7.91),(-10.357,-6.926),(-7.252,-8.011),(-4.004,-3.393),(-0.805,-3.54),(1.177,-4.433),(5.242,-0.124),(5.787,2.091),(6.111,4.494),(4.38,6.304),(0.807,4.692),(-1.283,3.171),(-2.318,1.09),(-5.021,0.658),(-11.024,-1.636),(-12.876,-4.287)],rests_children:true),
+                "generator": (graph:(identifier:"adcfb184e6198d08a398d8d4b357d3dc",path:"environment/lily_pads/lily_pad_scatter.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "local_transform": (translation:(4.0337524,0.17559814,-19.12677),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "69211a0dc0ed6c20",
+            name: Some("Board"),
+            components: {
+                "generator": (graph:(identifier:"d90c90561a67d0bdc60bee45e96ad4b0",path:"board/board.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "influence_map": (source:"region",reach:1.4,border:true,margin:1.5,density:(emission:5.0,emission_width:0.3,push:5.0,turbulence:10.0,turbulence_size:1.0,vorticity:8.0,fade:0.3,contained:true,height:1.0,fog_thickness:1.0,fog_color:(0.1884,0.3914,0.241),fog_glow:30000.0)),
+                "local_transform": (translation:(-0.07678223,9.1,0.012500882),rotation:(0.0,0.0,0.0,1.0),scale:(4.0,4.0,4.0)),
+                "neti_nori_board_rules": (first_board_size:4,board_width:16.0,region_fade:0.5,invalid_rise:0.08,invalid_fall:0.4,invalid_smoke_colour:(1.0,0.05,0.02)),
+                "neti_nori_weather": (calm:(graph:(identifier:"b220e1ba2c79546ad1a247c25a427232",path:"environment/weather/weather.environment_graph.ron"),parameters:{"3754365e9829aefa":0.25,"6757067c7455b6b7":4.0,"6ebd856ca3526ffc":1.0,"d2931ac707bc5af0":0.5,"dbf4eeac3a2fed3f":0.0,"efbecfd7b4429474":0.6}),severe:(graph:(identifier:"b220e1ba2c79546ad1a247c25a427232",path:"environment/weather/weather.environment_graph.ron"),parameters:{}),calm_board_size:4,severe_board_size:7,environment_blend:4.0,lightning:(flash_light:Some("5d26025a1fa87784"),flash_power:10000000000.0,flash_camera:Some("54d1b2a64667e32e"),flash_exposure:1.0,strike_from_severity:0.5,rarest_interval:25.0,soonest_interval:5.0,farthest_distance:1500.0)),
+                "particle_emitter": (effect:(identifier:"1ab4aa3dccf3473441599ab31a947ada",path:"board/dissolve_leaves.particle_graph.ron"),emitting:true,spawn_rate_scale:1.0,seed:0),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "b6086f5ef1e62b9e",
+            name: Some("0"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "3c52c37b4ca624b4e987c33cf61860e5",
+                path: "sets/0_terracotta_ceramic_spain/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "7d61ec1714d905a6",
+            name: Some("1"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "34ddddb466d68378dad9c5dee890ba5c",
+                path: "sets/1_wood_pearl_bamboo_china/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "6e54b5352f05cc48",
+            name: Some("2"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "ea18fead1475322aed6dd5d63d577d2d",
+                path: "sets/2_jade_acrylic_china/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "7e7ce6a4df5cf41c",
+            name: Some("3"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "ee7f10f3b7fa476ee76f5a5a72762f82",
+                path: "sets/3_terracotta_ceramic_india/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "5a07e46d8bfa2241",
+            name: Some("4"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "9b0483f9eaba3b4ca8b1d52c6f9ddf78",
+                path: "sets/4_clay_painted_clay_greece/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "311761ae6400ee6c",
+            name: Some("5"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "d13e2d2859c7836e6689f78eba3a493c",
+                path: "sets/5_carved_wood_pebble_celtic/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "5ceb27f2876327b1",
+            name: Some("6"),
+            parent: Some("69211a0dc0ed6c20"),
+            prefab: Some((
+                identifier: "509cfec88adc51c7fb18b6bd24598ec6",
+                path: "sets/6_lightwood_inlaywood_middle_east/set.prefab.ron",
+            )),
+            components: {
+                "local_transform": (translation:(-1.1625366,-2.6525261,-0.7875824),rotation:(0.0,0.0,0.0,1.0),scale:(0.25,0.25,0.25)),
+            },
+        ),
+        (
+            identifier: "6e5085c767117bfa",
+            name: Some("Tile Stack 1"),
+            components: {
+                "local_transform": (translation:(-10.261031,8.8,4.550843),rotation:(0.0,0.017018395,0.0,0.99985516),scale:(1.0,1.0,1.0)),
+                "neti_nori_tile_stack": (),
+            },
+        ),
+        (
+            identifier: "6e5dca64cd8eb40e",
+            name: Some("Point light 5"),
+            components: {
+                "local_transform": (translation:(20.181782,3.6286004,0.2776544),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:80000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "7048af48c0496d5d",
+            name: Some("Point light 8"),
+            components: {
+                "local_transform": (translation:(-16.585606,5.1703424,-0.25387192),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:30000000.0,range:5.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "82e45446fbd88c30",
+            name: Some("Terrain 2"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_inputs": {"ground":"aa375d7e179991ba","paint":"6e5b918004229e9a"},
+                "terrain": (sculpt_baked:true,sculpt_bake:Some((identifier:"55998262b7cd162488a7af9ca62413f4",path:"scenes/main/82e45446fbd88c30.sculpt_bake"))),
+            },
+        ),
+        (
+            identifier: "398a48a74c389d12",
+            name: Some("Blockout"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,-7.721157,-3.2420921),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.865634,1.0)),
+                "node_flags": (display:true,bypass:true),
+                "node_inputs": {"ground":"e01310a435fa346f"},
+                "terrain_shape": (solid:assembly(parts:[(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(1.2114315,3.507475,2.1690636),rotation:(0.0,0.24047506,0.0,0.9706553),scale:(0.9569854,0.3240512,0.99999994)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(4.138708,3.5074139,-6.6095924),rotation:(0.0,0.24047506,0.0,0.9706553),scale:(0.9569854,0.3240512,0.99999994)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-3.021082,3.5074139,-6.5865517),rotation:(0.0,0.24047506,0.0,0.9706553),scale:(0.9569854,0.3240512,0.99999994)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-2.2346745,3.5073528,-12.549351),rotation:(0.0,0.24047506,0.0,0.9706553),scale:(0.9569854,0.28342542,0.99999994)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(-9.609156,3.5072918,-14.491276),rotation:(0.0,0.24047506,0.0,0.9706553),scale:(0.9569854,0.28342542,0.99999994)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(11.897223,3.507475,4.8741417),rotation:(0.0,0.0,0.0,1.0),scale:(0.9569855,0.35168543,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(16.61379,2.7940812,7.1982102),rotation:(0.0,0.99999785,0.0,-0.002081819),scale:(0.9569856,0.2475039,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(9.953566,2.7940345,13.622784),rotation:(0.0,0.99999785,0.0,-0.002081819),scale:(0.9569856,0.2475039,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(16.309813,2.7940345,16.918425),rotation:(0.0,0.99999785,0.0,-0.002081819),scale:(0.9569856,0.2475039,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(12.851162,2.793988,21.838905),rotation:(0.0,0.99999785,0.0,-0.002081819),scale:(0.9569856,0.21647474,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(18.48761,2.7939413,26.97549),rotation:(0.0,0.99999785,0.0,-0.002081819),scale:(0.9569856,0.21647474,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(8.39605,2.7940812,-0.14837646),rotation:(0.0,0.9711538,0.0,0.23845387),scale:(0.956985,0.2686104,0.99999934)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(29.916668,3.266826,-12.193987),rotation:(0.0,0.3575683,0.0,0.933887),scale:(1.2691805,0.30181718,1.3406694)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(30.79311,3.2667692,-24.597214),rotation:(0.0,0.3575683,0.0,0.933887),scale:(1.2691805,0.30181718,1.3406694)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(21.629076,3.2667692,-22.268213),rotation:(0.0,0.3575683,0.0,0.933887),scale:(1.2691805,0.30181718,1.3406694)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(20.68476,3.2667122,-30.307041),rotation:(0.0,0.3575683,0.0,0.933887),scale:(1.2691805,0.26397884,1.3406694)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(10.602554,3.2666554,-30.474995),rotation:(0.0,0.3575683,0.0,0.933887),scale:(1.2691805,0.26397884,1.3406694)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(44.490402,3.266826,-12.092716),rotation:(0.0,0.122489765,0.0,0.9924698),scale:(1.2638067,0.32755536,1.3462133)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-14.353317,3.2667649,25.810446),rotation:(0.0,0.8866015,0.0,-0.46253407),scale:(1.2691464,0.30181718,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-12.374691,3.2667081,38.086163),rotation:(0.0,0.8866015,0.0,-0.46253407),scale:(1.2691464,0.30181718,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-3.9844742,3.2667081,33.72634),rotation:(0.0,0.8866015,0.0,-0.46253407),scale:(1.2691464,0.30181718,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-1.2296696,3.2666512,41.337223),rotation:(0.0,0.8866015,0.0,-0.46253407),scale:(1.2691464,0.26397884,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(8.624573,3.2665944,39.198765),rotation:(0.0,0.8866015,0.0,-0.46253407),scale:(1.2691464,0.26397884,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(-28.56522,3.2667649,29.039337),rotation:(0.0,0.97181743,0.0,-0.2357347),scale:(1.2638059,0.32755536,1.3462126)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-27.635498,3.266826,3.3591223),rotation:(0.0,0.99983996,0.0,0.017890336),scale:(1.2691463,0.30181718,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-36.875206,3.2667692,11.679941),rotation:(0.0,0.99983996,0.0,0.017890336),scale:(1.2691463,0.30181718,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-28.661484,3.2667692,16.363798),rotation:(0.0,0.99983996,0.0,0.017890336),scale:(1.2691463,0.30181718,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-33.561203,3.2667122,22.806408),rotation:(0.0,0.99983996,0.0,0.017890336),scale:(1.2691463,0.26397884,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(-26.419552,3.2666554,29.92511),rotation:(0.0,0.99983996,0.0,0.017890336),scale:(1.2691463,0.26397884,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(-38.0569,3.266826,-6.8290253),rotation:(0.0,0.96619225,0.0,0.25782263),scale:(1.2638066,0.32755536,1.3462133)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(5.9426413,2.910943,-36.119984),rotation:(0.0,0.69534004,0.0,0.7186809),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-2.403759,2.9108925,-45.33659),rotation:(0.0,0.69534004,0.0,0.7186809),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-7.064831,2.9108925,-37.10992),rotation:(0.0,0.69534004,0.0,0.7186809),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-13.520996,2.9108417,-41.991764),rotation:(0.0,0.69534004,0.0,0.7186809),scale:(1.2691464,0.23523019,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(-20.61988,2.9107912,-34.830402),rotation:(0.0,0.69534004,0.0,0.7186809),scale:(1.2691464,0.23523019,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(16.101862,2.910943,-46.569584),rotation:(0.0,0.5020921,0.0,0.8648141),scale:(1.2638062,0.2918829,1.3462132)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(29.311329,2.9109974,-24.527632),rotation:(0.0,0.26687646,0.0,0.9637308),scale:(1.2691464,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(32.52706,2.9109468,-36.53876),rotation:(0.0,0.26687646,0.0,0.9637308),scale:(1.2691464,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(23.087507,2.9109468,-35.992283),rotation:(0.0,0.26687646,0.0,0.9637308),scale:(1.2691464,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(23.686855,2.910896,-44.064167),rotation:(0.0,0.26687646,0.0,0.9637308),scale:(1.2691464,0.23523019,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(13.819981,2.9108455,-46.14356),rotation:(0.0,0.26687646,0.0,0.9637308),scale:(1.2691464,0.23523019,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(43.600677,2.9109974,-21.660816),rotation:(0.0,0.027270323,0.0,0.9996281),scale:(1.2638066,0.2918829,1.3462133)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-34.46045,2.910943,12.6708765),rotation:(0.0,0.9892833,0.0,-0.1460084),scale:(1.2691464,0.26894775,1.3406329)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-40.517822,2.9108925,23.52981),rotation:(0.0,0.9892833,0.0,-0.1460084),scale:(1.2691464,0.26894775,1.3406329)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-31.231567,2.9108925,25.310047),rotation:(0.0,0.9892833,0.0,-0.1460084),scale:(1.2691464,0.26894775,1.3406329)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-33.788086,2.9108417,32.989807),rotation:(0.0,0.9892833,0.0,-0.1460084),scale:(1.2691464,0.23523019,1.3406329)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(-24.730122,2.9107912,37.420643),rotation:(0.0,0.9892833,0.0,-0.1460084),scale:(1.2691464,0.23523019,1.3406329)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(-47.61371,2.910943,6.3942695),rotation:(0.0,0.99536246,0.0,0.09619544),scale:(1.2638068,0.2918829,1.3462135)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-30.964565,2.9109974,-13.1797905),rotation:(0.0,0.9386126,0.0,0.3449731),scale:(1.2691466,0.26894775,1.3406336)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(-43.37288,2.9109468,-12.37858),rotation:(0.0,0.9386126,0.0,0.3449731),scale:(1.2691466,0.26894775,1.3406336)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(-39.83145,2.9109468,-3.6114802),rotation:(0.0,0.9386126,0.0,0.3449731),scale:(1.2691466,0.26894775,1.3406336)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(-47.669983,2.910896,-1.5936017),rotation:(0.0,0.9386126,0.0,0.3449731),scale:(1.2691466,0.23523019,1.3406336)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(-46.47918,2.9108455,8.419444),rotation:(0.0,0.9386126,0.0,0.3449731),scale:(1.2691466,0.23523019,1.3406336)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(-32.82608,2.9109974,-27.634502),rotation:(0.0,0.8280997,0.0,0.5605808),scale:(1.2638059,0.2918829,1.3462129)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(35.31569,2.911004,17.665731),rotation:(0.0,-0.18684,0.0,0.9823904),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(46.801865,2.9109535,12.903788),rotation:(0.0,-0.18684,0.0,0.9823904),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(40.62111,2.9109535,5.748228),rotation:(0.0,-0.18684,0.0,0.9823904),scale:(1.2691464,0.26894775,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(47.389343,2.9109027,1.309145),rotation:(0.0,-0.18684,0.0,0.9823904),scale:(1.2691464,0.23523019,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(43.031487,2.9108522,-7.7841587),rotation:(0.0,-0.18684,0.0,0.9823904),scale:(1.2691464,0.23523019,1.3406334)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(41.7415,2.911004,30.746744),rotation:(0.0,-0.41761726,0.0,0.90862304),scale:(1.2638066,0.2918829,1.3462132)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(16.54157,2.9110584,35.7768),rotation:(0.0,-0.63397866,0.0,0.77335054),scale:(1.2691462,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.418116,9.418116,9.418116),transform:(translation:(26.772417,2.911008,42.84348),rotation:(0.0,-0.63397866,0.0,0.77335054),scale:(1.2691462,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(8.104617,8.104617,8.104617),transform:(translation:(29.431324,2.911008,33.769676),rotation:(0.0,-0.63397866,0.0,0.77335054),scale:(1.2691462,0.26894775,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.3418045,7.3418045,7.3418045),transform:(translation:(36.83185,2.910957,37.0479),rotation:(0.0,-0.63397866,0.0,0.77335054),scale:(1.2691462,0.23523019,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(7.049219,7.049219,7.049219),transform:(translation:(42.107437,2.9109066,28.454456),rotation:(0.0,-0.63397866,0.0,0.77335054),scale:(1.2691462,0.23523019,1.3406333)),combination:add,smoothness:0.0),(kind:sphere,size:(9.972982,9.972982,9.972982),transform:(translation:(9.037558,2.9110584,48.27055),rotation:(0.0,0.80135906,0.0,-0.59818363),scale:(1.2638062,0.2918829,1.3462131)),combination:add,smoothness:0.0),(kind:sphere,size:(6.558,6.558,6.558),transform:(translation:(-16.394844,3.507597,-21.664066),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,0.40157074,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(3.452712,3.452712,3.452712),transform:(translation:(-10.805707,4.5826683,16.37637),rotation:(-0.108052574,-0.19701417,-0.021852039,0.974183),scale:(2.1649768,0.45792243,1.2981442)),combination:subtract,smoothness:0.0),(kind:sphere,size:(2.0,2.0,2.0),transform:(translation:(-6.935863,2.609099,13.206654),rotation:(0.0,0.049753796,0.0,0.9987614),scale:(2.553592,0.70113605,1.2939591)),combination:add,smoothness:0.0),(kind:sphere,size:(3.452712,3.452712,3.452712),transform:(translation:(-2.7834034,4.3846965,19.856853),rotation:(-0.108052574,-0.19701417,-0.02185203,0.974183),scale:(2.1649768,0.45792243,1.2981442)),combination:subtract,smoothness:0.0),(kind:sphere,size:(2.0,2.0,2.0),transform:(translation:(8.7623,3.5678997,-10.906239),rotation:(0.0,0.0,0.0,1.0),scale:(1.7733468,1.3635795,1.0)),combination:add,smoothness:0.0),(kind:sphere,size:(2.251193,2.251193,2.251193),transform:(translation:(19.776846,6.1623898,-0.78236103),rotation:(-0.10695119,-0.56889564,-0.077632114,0.811722),scale:(5.12306,1.4569716,1.2981443)),combination:subtract,smoothness:0.0),(kind:sphere,size:(3.3991907,3.3991907,3.3991907),transform:(translation:(17.862396,5.7607703,6.3718834),rotation:(0.0,-0.12698418,0.0,0.99190474),scale:(1.3139254,1.0,2.4861205)),combination:subtract,smoothness:0.0)]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"67777c3d654d7151ef70ff2e5c24d8bd",path:"environment/terrain/swamp_soil/swamp_soil.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "e01310a435fa346f",
+            name: Some("Ground"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "terrain_shape": (solid:ground(height:0.0,extent:(82.0,82.0),depth:5.0),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:10.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"67777c3d654d7151ef70ff2e5c24d8bd",path:"environment/terrain/swamp_soil/swamp_soil.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "527111ad88b74b28",
+            name: Some("Geometry 1"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-0.14125809,-1.0596704,-0.67670614),rotation:(0.0,0.0,-0.056280226,0.99841505),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"888ba5122b5a1e88"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"6cafe38c7f8670f4e87d3f46e9219ea4",path:"environment/ruins/ruin/ruin.usd/ruin/masonry/masonry_1.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"22f6d5dd6d66a66905a494f1676375f2",path:"environment/ruins/ruin/masonry_1.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "f28f9e973126a5cf",
+            name: Some("Geometry 2"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-0.14125809,-1.0596704,-0.67670614),rotation:(0.0,0.0,-0.056280226,0.99841505),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"527111ad88b74b28"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"57cdfab10635f14c27af207e33365db8",path:"environment/ruins/ruin/ruin.usd/ruin/masonry/masonry_2.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"22b5fd330ed8359e07956ccd15d001d9",path:"environment/ruins/ruin/masonry_2.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "f2dd9d33d4eaf5e1",
+            name: Some("Geometry 3"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-0.14125809,-1.0596704,-0.67670614),rotation:(0.0,0.0,-0.056280226,0.99841505),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"f28f9e973126a5cf"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"bda64666cc3c3ad37bc922719e4e9b66",path:"environment/ruins/ruin/ruin.usd/ruin/masonry/masonry_3.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"e7b4b697005350ae849b7fef35f6a1a4",path:"environment/ruins/ruin/masonry_3.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "a8e115b21143db3a",
+            name: Some("Geometry 4"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-0.14125809,-1.0596704,-0.67670614),rotation:(0.0,0.0,-0.056280226,0.99841505),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"f2dd9d33d4eaf5e1"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"4dd7495f11917f75a4fa0419f93e1886",path:"environment/ruins/ruin/ruin.usd/ruin/masonry/masonry_4.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"be10c4bc724400c1670773933bac8472",path:"environment/ruins/ruin/masonry_4.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "8fbbfe151e0f1b73",
+            name: Some("Geometry 5"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-0.14125809,-1.0596704,-0.67670614),rotation:(0.0,0.0,-0.056280226,0.99841505),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"a8e115b21143db3a"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"46c82bc4ebbef1632745f17844f13fac",path:"environment/ruins/ruin/ruin.usd/ruin/masonry/masonry_5.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"1f38137e311607e958fd03e3761c9422",path:"environment/ruins/ruin/masonry_5.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "063428aa249ed8ef",
+            name: Some("Geometry 6"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-12.658502,2.6424527,7.149685),rotation:(0.1882503,-0.23600441,0.7670346,0.5661464),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"8fbbfe151e0f1b73"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"66285aadc1529cfe451075ecba0bb03f",path:"environment/ruins/debris/ruin_debris.usd/ruin_debris/wall_chunk_03/debris_2/stones.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"bd81b141ca16c76d65a6b43ed219507a",path:"environment/ruins/debris/debris_2_2.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "27cfcabe8a26c36d",
+            name: Some("Geometry 7"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-4.3355613,1.7541188,14.9502325),rotation:(-0.015919255,0.57130414,-0.35090348,0.7417715),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"063428aa249ed8ef"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"f6aff2172b32925f773f445db6f40e01",path:"environment/ruins/debris/ruin_debris.usd/ruin_debris/wall_chunk_01/debris_1/stones.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"960e58a03f42928a663de641eb1b1899",path:"environment/ruins/debris/debris_1_2.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "8d28aecf336a621e",
+            name: Some("Geometry 8"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(11.989513,1.0441258,-3.6769118),rotation:(0.058012947,0.07539115,-0.51895225,0.84949344),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"27cfcabe8a26c36d"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"157cba78764a48a3275ab1e5df93b032",path:"environment/ruins/debris/ruin_debris.usd/ruin_debris/wall_chunk_02/debris_2/stones.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"bd81b141ca16c76d65a6b43ed219507a",path:"environment/ruins/debris/debris_2_2.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "3972f41b1def1df3",
+            name: Some("Sculpt 1"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_flags": (display:true,bypass:true),
+                "node_inputs": {"ground":"0a87779e3c8e34f1"},
+                "sculpt_layer": (strength:1.0,finest_detail:0.04,strokes:Some((identifier:"24a43a44e67b0fbcb8d2ccff5ca159c0",path:"scenes/main/3972f41b1def1df3.sculpt_layer.ron"))),
+            },
+        ),
+        (
+            identifier: "0a87779e3c8e34f1",
+            name: Some("Primitive 1"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(-21.435892,1.616394,17.211315),rotation:(0.0,0.5464405,0.0,0.83749795),scale:(6.1534057,1.0,1.2273974)),
+                "node_flags": (display:true,bypass:true),
+                "node_inputs": {"ground":"398a48a74c389d12"},
+                "terrain_shape": (solid:primitive(kind:sphere,size:(3.1511002,3.1511002,3.1511002)),combination:subtract,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:None,center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "6e5b918004229e9a",
+            name: Some("Paint 1"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "paint_layer": (items:Some((identifier:"efa55f3531c7ff4d8867801f9f7fbb16",path:"scenes/main/6e5b918004229e9a.paint_layer.ron"))),
+            },
+        ),
+        (
+            identifier: "eb66c7e7addf4d51",
+            name: Some("Primitive 2"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,10.900878,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(7.3257484,4.1906967,4.2608376)),
+                "node_flags": (display:true,bypass:true),
+                "node_inputs": {"ground":"3972f41b1def1df3"},
+                "terrain_shape": (solid:primitive(kind:box,size:(1.4121424,1.9999061,3.0144308)),combination:subtract,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:None,center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "8f07d18c75f5e40e",
+            name: Some("Sculpt 2"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_flags": (display:true,bypass:true),
+                "node_inputs": {"ground":"eb66c7e7addf4d51"},
+                "sculpt_layer": (strength:1.0,finest_detail:0.04,strokes:Some((identifier:"def24150ba16d495d63fc14d7757871f",path:"scenes/main/8f07d18c75f5e40e.sculpt_layer.ron"))),
+            },
+        ),
+        (
+            identifier: "888ba5122b5a1e88",
+            name: Some("Sculpt 3"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_inputs": {"ground":"8f07d18c75f5e40e"},
+                "sculpt_layer": (strength:1.0,finest_detail:0.04,strokes:Some((identifier:"4a1c2021d0a1da2367eab3f4732f1649",path:"scenes/main/888ba5122b5a1e88.sculpt_layer.ron"))),
+            },
+        ),
+        (
+            identifier: "1628b41f36cc4bbd",
+            name: Some("Geometry 9"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(11.989513,1.0441258,-3.6769118),rotation:(0.058012947,0.07539115,-0.51895225,0.84949344),scale:(2.0,2.0,1.9955639)),
+                "node_inputs": {"ground":"8d28aecf336a621e"},
+                "terrain_shape": (solid:geometry(geometry:(identifier:"157cba78764a48a3275ab1e5df93b032",path:"environment/ruins/debris/ruin_debris.usd/ruin_debris/wall_chunk_02/debris_2/stones.mesh"),mapping:mesh,materials:[]),combination:add,smoothness:0.0,displacement:(pattern:noise,alpha:None,amplitude:0.0,scale:8.0,seed:0,octaves:3),surface:(material:Some((identifier:"bd81b141ca16c76d65a6b43ed219507a",path:"environment/ruins/debris/debris_2_2.surface_shading_graph.ron")),center:(0.0,0.0,0.0),rotation:0.0,size:1.0,exposure:0.0,contrast:1.0,normal_strength:1.0,roughness:0.0)),
+            },
+        ),
+        (
+            identifier: "aa375d7e179991ba",
+            name: Some("Sculpt 4"),
+            parent: Some("82e45446fbd88c30"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "node_inputs": {"ground":"1628b41f36cc4bbd"},
+                "sculpt_layer": (strength:1.0,finest_detail:0.1,strokes:Some((identifier:"60902951ff63bc1d9968943a8b267874",path:"scenes/main/aa375d7e179991ba.sculpt_layer.ron"))),
+            },
+        ),
+        (
+            identifier: "8830ea068298691d",
+            name: Some("Spot light 3"),
+            components: {
+                "local_transform": (translation:(23.02607,40.058952,28.682747),rotation:(-0.38696375,0.19889592,-0.108257115,0.89385676),scale:(1.0,1.0,1.0)),
+                "shadow_bounds": (bounds:(center:(-23.012,-22.39,-28.4),size:(29.811,26.482,28.078),yaw_degrees:-1.7,lean:(-0.146,-0.136))),
+                "spot_light": (color:(0.2379,0.8761,0.9294),luminous_power_lumens:3000000.0,range:79.354,inner_cone_angle_radians:0.2203,outer_cone_angle_radians:0.2716,casts_shadows:true),
+            },
+        ),
+        (
+            identifier: "8bd6f3bb9a09881d",
+            name: Some("Point light 12"),
+            components: {
+                "local_transform": (translation:(-5.798896,4.5810547,14.195707),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:30000000.0,range:10.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "8fc85abddad62fda",
+            name: Some("Scatter Lillypads 3"),
+            components: {
+                "area": (points:[(34.127,-16.524),(37.807,-10.206),(40.471,-8.007),(42.582,-0.274),(41.937,2.32),(39.899,4.539),(32.934,6.561),(31.248,-0.517),(33.739,-0.563),(36.321,-2.285),(35.728,-5.178),(32.907,-7.781),(33.27,-9.979),(33.188,-12.481)],rests_children:true),
+                "generator": (graph:(identifier:"adcfb184e6198d08a398d8d4b357d3dc",path:"environment/lily_pads/lily_pad_scatter.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "local_transform": (translation:(-19.411316,-0.8635254,9.187714),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "984aae19fa9f9216",
+            name: Some("Sky"),
+            components: {
+                "environment_lighting": (sky:PhysicalAtmosphere(turbidity:10.0,ground_albedo:(0.3,0.3,0.3)),image_based_lighting_intensity:1.5,fog_density:0.2,fog_color:(0.6845,0.7187,0.3086),fog_scale_height:1.0,fog_base_height:2.0),
+            },
+        ),
+        (
+            identifier: "9c5e3947bc52cc2e",
+            name: Some("Ambience"),
+            components: {
+                "audio_emitter": (sound:(event:(identifier:"76d11e9872c147018fe87d0c41106d73",path:"audio/niri_nori_niri_nori.fspro/Ambience/Swamp/Bed.audio_event"),parameters:{}),autoplay:true),
+                "local_transform": (translation:(-8.598206,2.7857056,-7.712555),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "9d0ade5b912eb732",
+            name: Some("Point light"),
+            components: {
+                "local_transform": (translation:(13.905573,3.448059,-11.072453),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:40000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "a865bcfd8ffa1413",
+            name: Some("Spot light 2"),
+            components: {
+                "local_transform": (translation:(-66.92896,54.813602,-53.53981),rotation:(-0.87117594,0.027339287,0.40609807,0.27457127),scale:(1.0,1.0,0.9834158)),
+                "node_flags": (display:false,bypass:true),
+                "shadow_bounds": (bounds:(center:(52.065,-54.32,43.063),size:(42.933,7.036,41.675),yaw_degrees:0.0,lean:(-1.438,-1.025))),
+                "spot_light": (color:(0.609,0.9047,1.0),luminous_power_lumens:60000000.0,range:138.102,inner_cone_angle_radians:0.1531,outer_cone_angle_radians:0.4026,casts_shadows:true),
+            },
+        ),
+        (
+            identifier: "a8853aaf0ba62ea1",
+            name: Some("Point light 9"),
+            components: {
+                "local_transform": (translation:(-9.413275,6.1646123,-29.734777),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:30000000.0,range:5.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "acae9ec98cc789c2",
+            name: Some("Scatter Lillypads"),
+            components: {
+                "area": (points:[(9.49,-7.151),(11.893,-7.453),(12.541,-4.1),(17.035,-2.686),(14.569,2.493),(11.807,3.78),(10.441,5.684),(5.328,4.632),(4.006,-1.429),(1.208,-6.717)],rests_children:true),
+                "generator": (graph:(identifier:"adcfb184e6198d08a398d8d4b357d3dc",path:"environment/lily_pads/lily_pad_scatter.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "local_transform": (translation:(-1.9738874,2.507141,19.08606),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+        (
+            identifier: "adc3a2e44fd8eef3",
+            name: Some("Point light 4"),
+            components: {
+                "local_transform": (translation:(-13.790571,3.6328175,-4.1648264),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,-0.17299671,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:80000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "bfae2e394b554cff",
+            name: Some("Point light 2"),
+            components: {
+                "local_transform": (translation:(-11.63629,4.764648,6.568651),rotation:(0.0,-0.64373696,0.0,0.76524687),scale:(1.0,1.0,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:80000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "c21a36bc3f22ea98",
+            name: Some("Point light 13"),
+            components: {
+                "local_transform": (translation:(13.59289,4.4111943,8.564907),rotation:(0.0,-0.6030221,0.0,0.7977245),scale:(1.0,0.9813572,1.0)),
+                "point_light": (color:(0.0266,0.2792,1.0),luminous_power_lumens:40000000.0,range:15.0,casts_shadows:false),
+                "wandering": (hover_height:4.0,keeps_above_lowest_height:false,lowest_height:0.0,speed:2.0,wander:3.0,wander_period:4.0,valley_pull:5.0,spacing:5.0,pointer_distance:5.0,roam_radius:1.0,steepest_slope:40.0),
+            },
+        ),
+        (
+            identifier: "ef4a21b90a0c9c79",
+            name: Some("Scatter Lillypads 2"),
+            components: {
+                "area": (points:[(-7.144,-4.526),(-6.785,-7.054),(-1.086,-9.419),(0.82,-8.906),(1.699,-4.258),(4.441,0.417),(5.54,2.601),(6.492,5.09),(5.108,7.259),(3.489,6.486),(1.653,6.02),(-0.134,5.282),(-2.358,2.725),(-2.633,1.361),(-3.843,-0.237),(-4.797,-1.317)],rests_children:true),
+                "generator": (graph:(identifier:"adcfb184e6198d08a398d8d4b357d3dc",path:"environment/lily_pads/lily_pad_scatter.geometry_graph.ron"),materials:[(identifier:"5ff7ef4384fc22c15b8316f0509fd438",path:"board/region_outline.surface_shading_graph.ron")],casts_shadows:false),
+                "local_transform": (translation:(-19.411316,-0.8635254,9.187714),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

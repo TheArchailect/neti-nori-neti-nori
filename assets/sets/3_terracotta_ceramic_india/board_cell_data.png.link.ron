@@ -1,0 +1,10 @@
+(
+    identifier: "958849572cc38b4d69f37b48cd5e5059",
+    source: "library:textures/norinori/3_board_terracotta_tile_ceramic_india/board_data.png",
+    fingerprint: (
+        path: "textures/norinori/3_board_terracotta_tile_ceramic_india/board_data.png",
+        byte_length: 636483,
+        modified_nanoseconds: 1795608118426288344,
+        content_digest: "84f16351eacb3406d34872f018a694c5278af0355ee775d3b0cf7481f6f61743",
+    ),
+)

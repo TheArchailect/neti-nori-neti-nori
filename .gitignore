@@ -1,0 +1,7 @@
+/cooked/
+local_settings.ron
+target/
+cooked/
+/.cargo/
+/authoring/
+Cargo.lock

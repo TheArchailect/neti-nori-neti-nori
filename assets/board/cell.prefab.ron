@@ -1,0 +1,115 @@
+(
+    identifier: "bae43314796b7e23493849d9d71d55ab",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "141c6c0d42576b3c",
+            name: Some("Cell"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "f1f95e7158e2106a",
+            name: Some("Mark"),
+            parent: Some("141c6c0d42576b3c"),
+            prefab: Some((identifier:"5783a40d26934ec58111763bd4580c00",path:"board/mark/mark.prefab.ron")),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:false),
+            },
+        ),
+        (
+            identifier: "e5b16fa9df2a6d67",
+            name: Some("Tile"),
+            parent: Some("141c6c0d42576b3c"),
+            prefab: Some("sets/0_terracotta_ceramic_spain/tile.prefab.ron"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:false),
+            },
+        ),
+        (
+            identifier: "6bab21a2b808ed54",
+            name: Some("BoardCell"),
+            parent: Some("141c6c0d42576b3c"),
+            prefab: Some("sets/0_terracotta_ceramic_spain/board_cell.prefab.ron"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:false),
+            },
+        ),
+        (
+            identifier: "822bd0e33aa73e4d",
+            name: Some("tile_shown"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Toggle(false),bindings:[(part:"Stone",target:Shown),(part:"Tile",target:Shown)]),
+            },
+        ),
+        (
+            identifier: "03d8b1c7bdd9a3ba",
+            name: Some("mark_shown"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Toggle(false),bindings:[(part:"Mark",target:Shown)]),
+            },
+        ),
+        (
+            identifier: "ec150ec24a1717b9",
+            name: Some("board_cell_state"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[]),
+            },
+        ),
+        (
+            identifier: "68318f9f043a39cd",
+            name: Some("region"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[]),
+            },
+        ),
+        (
+            identifier: "8147ae394254ca60",
+            name: Some("board_cell"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Prefab((identifier:"622e29b7f53633ba145ac4d664661272",path:"sets/0_terracotta_ceramic_spain/board_cell.prefab.ron")),bindings:[(part:"BoardCell",target:Prefab)]),
+            },
+        ),
+        (
+            identifier: "3c5d7cf67dbbb412",
+            name: Some("tile"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Prefab((identifier:"92c54efeec1aa2022d78e4e7b397bdc2",path:"sets/0_terracotta_ceramic_spain/tile.prefab.ron")),bindings:[(part:"Tile",target:Prefab)]),
+            },
+        ),
+        (
+            identifier: "c6c7d6c407502364",
+            name: Some("tile_standing"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[]),
+            },
+        ),
+        (
+            identifier: "6a9356e4ff1ac3f7",
+            name: Some("level_random"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[(part:"Tile",target:PlacementInput(name:"Random",channel:1))]),
+            },
+        ),
+        (
+            identifier: "b6d7e33880dd1546",
+            name: Some("region_hue"),
+            parent: Some("141c6c0d42576b3c"),
+            components: {
+                "prefab_parameter": (value:Number(0.0),bindings:[(part:"BoardCell",target:PlacementInput(name:"Region Hue",channel:0)),(part:"Tile",target:PlacementInput(name:"Region Hue",channel:0))]),
+            },
+        ),
+    ],
+)

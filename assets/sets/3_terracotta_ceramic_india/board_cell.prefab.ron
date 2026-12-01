@@ -1,0 +1,23 @@
+(
+    identifier: "d90814b9602fa30c84f7edf92336b17e",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "bbbdf70c3a93b525",
+            name: Some("Square_One1"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "a67dfcca62d4063c",
+            name: Some("square_one"),
+            parent: Some("bbbdf70c3a93b525"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"2d5885b1d409f2bd0dda7fc38f5174f0",path:"sets/3_terracotta_ceramic_india/meshes.usdc/Square_One1/square_one.mesh"),materials:[(identifier:"565ab1958bb8c390104475d0de736090",path:"sets/3_terracotta_ceramic_india/board_cell.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

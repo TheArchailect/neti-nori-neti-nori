@@ -1,0 +1,10 @@
+(
+    identifier: "c1494f87420d638ae2c80a65d69050a4",
+    source: "library:textures/norinori/6_board_lightwood_tile_inlaywood_me/tile_metalness.png",
+    fingerprint: (
+        path: "textures/norinori/6_board_lightwood_tile_inlaywood_me/tile_metalness.png",
+        byte_length: 1201,
+        modified_nanoseconds: 1795608137292995394,
+        content_digest: "03d2d2018906164460411808d75f585905e75ba2ca631d0057dd807221fc1fc3",
+    ),
+)

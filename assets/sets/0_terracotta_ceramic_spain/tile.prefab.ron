@@ -1,0 +1,22 @@
+(
+    identifier: "92c54efeec1aa2022d78e4e7b397bdc2",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "b5c2dffbfd225d96",
+            name: Some("Tile2"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "9b2e649eea5d0117",
+            name: Some("tile"),
+            parent: Some("b5c2dffbfd225d96"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"8652020f9996badaa2367b837b7027d2",path:"sets/0_terracotta_ceramic_spain/meshes.usdc/Tile2/tile.mesh"),materials:[(identifier:"bb3bba2b1e43ddd757526ea2e5a4cc63",path:"sets/0_terracotta_ceramic_spain/tile.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+    ],
+)

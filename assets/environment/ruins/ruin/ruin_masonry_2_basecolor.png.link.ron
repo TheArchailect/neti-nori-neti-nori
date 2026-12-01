@@ -1,0 +1,10 @@
+(
+    identifier: "ee8bacf60e5d9c4915dacedfa5632ac6",
+    source: "library:usd/ruin/textures/ruin_masonry_2_basecolor.png",
+    fingerprint: (
+        path: "usd/ruin/textures/ruin_masonry_2_basecolor.png",
+        byte_length: 25066406,
+        modified_nanoseconds: 1795862689529891376,
+        content_digest: "5ac3b52f4948e9b9ec348f74f39c677e8f428776be9457973f3322a5dbac133b",
+    ),
+)

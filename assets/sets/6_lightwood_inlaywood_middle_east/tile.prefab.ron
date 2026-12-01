@@ -1,0 +1,22 @@
+(
+    identifier: "4712fe532f9b5b1d981ef586da15bcfc",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "f2f64bf498ccba8e",
+            name: Some("Tile6"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "25a249ac5d20ccd3",
+            name: Some("tile"),
+            parent: Some("f2f64bf498ccba8e"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"effecbbc284a40aaf672661752c0102d",path:"sets/6_lightwood_inlaywood_middle_east/meshes.usdc/Tile6/tile.mesh"),materials:[(identifier:"74d833fcbe10f573dd9eb78a4b1df214",path:"sets/6_lightwood_inlaywood_middle_east/tile.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+    ],
+)

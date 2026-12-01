@@ -1,0 +1,10 @@
+(
+    identifier: "70dfb7d6ccf20d74f16c637ace935ee4",
+    source: "library:textures/norinori/4_board_clay_tile_paintedclay_greece/tile_roughness.png",
+    fingerprint: (
+        path: "textures/norinori/4_board_clay_tile_paintedclay_greece/tile_roughness.png",
+        byte_length: 280343,
+        modified_nanoseconds: 1795608124469194495,
+        content_digest: "8c3fac21cbf3de84d6d31284888f0dea8ff9f1d8e895dec9987bc39dea6d7eb7",
+    ),
+)

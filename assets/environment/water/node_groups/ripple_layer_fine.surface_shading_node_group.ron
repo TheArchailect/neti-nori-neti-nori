@@ -1,0 +1,161 @@
+(
+    identifier: "007b23c39f9bb3a3d3825ad3f54d25df",
+    version: 1,
+    format: "surface_shading_node_group",
+    graph: (
+        nodes: [
+            (
+                identifier: 3,
+                kind: "attribute",
+                position: (393.2411, 1023.8165),
+                settings: {"name": "water.flow"},
+            ),
+            (
+                identifier: 4,
+                kind: "attribute",
+                position: (393.2411, 479.81653),
+                settings: {"name": "frame.time"},
+            ),
+            (
+                identifier: 5,
+                kind: "geometry",
+                position: (-246.7589, 645.8165),
+            ),
+            (
+                identifier: 6,
+                kind: "separate_xyz",
+                position: (73.241104, 597.8165),
+            ),
+            (
+                identifier: 7,
+                kind: "combine_xyz",
+                position: (393.2411, 585.8165),
+            ),
+            (
+                identifier: 20,
+                kind: "image_texture",
+                position: (1033.2411, 491.41653),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"93672be4b7cc76e93bf5cfb3f1a4c89b",path:"environment/water/fine_ripple_normal.jpg"))),
+            ),
+            (
+                identifier: 21,
+                kind: "image_texture",
+                position: (1033.2411, 645.4165),
+                settings: {"encoding": "data"},
+                extra: (texture: Some((identifier:"93672be4b7cc76e93bf5cfb3f1a4c89b",path:"environment/water/fine_ripple_normal.jpg"))),
+            ),
+            (
+                identifier: 22,
+                kind: "mix_color",
+                position: (1353.2411, 573.4165),
+            ),
+            (
+                identifier: 26,
+                kind: "node_group_call",
+                position: (713.2411, 629.4165),
+                call: Some((node_group: "cc25c7a6da9d1fc8074aa126d018c30e", definition: (kind: "node_group_call", category: "Node Group", inputs: [(identifier: "input_27", label: "Time", port_type: Float, default: Float(0.5), range: (0.0, 1.0)), (identifier: "input_26", label: "Position", port_type: Vector3, default: Vector3((0.0, 0.0, 0.0)), range: (0.0, 1.0)), (identifier: "input_32", label: "Cycle", port_type: Float, default: Float(4.0), range: (0.0, 1.0)), (identifier: "input_33", label: "Tile Size", port_type: Float, default: Float(1.0), range: (0.0, 1.0)), (identifier: "input_28", label: "Flow", port_type: Vector3, default: Vector3((0.0, 0.0, 0.0)), range: (0.0, 1.0))], outputs: [(identifier: "output_30", label: "Blend", port_type: Float), (identifier: "output_29", label: "Coordinates B", port_type: Vector3), (identifier: "output_31", label: "Coordinates A", port_type: Vector3)], settings: [], role: Call))),
+            ),
+            (
+                identifier: 28,
+                kind: "node_group_output_color",
+                position: (1993.2411, 602.4165),
+                name: Some("Color"),
+            ),
+            (
+                identifier: 29,
+                kind: "node_group_input_float",
+                position: (393.2411, 893.8165),
+                values: {"default": Float(1.0)},
+                name: Some("Tile Size"),
+            ),
+            (
+                identifier: 30,
+                kind: "node_group_input_float",
+                position: (393.2411, 763.8165),
+                values: {"default": Float(4.0)},
+                name: Some("Cycle"),
+            ),
+            (
+                identifier: 31,
+                kind: "node_group_input_float",
+                position: (1353.2411, 751.4165),
+                values: {"default": Float(1.0)},
+                name: Some("Strength"),
+            ),
+            (
+                identifier: 32,
+                kind: "mix_color",
+                position: (1673.2411, 602.4165),
+                values: {"first": Vector3((0.5, 0.5, 1.0))},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 5, port: "world_position"),
+                to: (node: 6, port: "vector"),
+            ),
+            (
+                from: (node: 6, port: "x"),
+                to: (node: 7, port: "x"),
+            ),
+            (
+                from: (node: 6, port: "z"),
+                to: (node: 7, port: "y"),
+            ),
+            (
+                from: (node: 20, port: "color"),
+                to: (node: 22, port: "first"),
+            ),
+            (
+                from: (node: 21, port: "color"),
+                to: (node: 22, port: "second"),
+            ),
+            (
+                from: (node: 3, port: "value"),
+                to: (node: 26, port: "input_28"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 26, port: "input_27"),
+            ),
+            (
+                from: (node: 7, port: "vector"),
+                to: (node: 26, port: "input_26"),
+            ),
+            (
+                from: (node: 26, port: "output_29"),
+                to: (node: 21, port: "vector"),
+            ),
+            (
+                from: (node: 26, port: "output_30"),
+                to: (node: 22, port: "factor"),
+            ),
+            (
+                from: (node: 26, port: "output_31"),
+                to: (node: 20, port: "vector"),
+            ),
+            (
+                from: (node: 29, port: "value"),
+                to: (node: 26, port: "input_33"),
+            ),
+            (
+                from: (node: 30, port: "value"),
+                to: (node: 26, port: "input_32"),
+            ),
+            (
+                from: (node: 31, port: "value"),
+                to: (node: 32, port: "factor"),
+            ),
+            (
+                from: (node: 22, port: "color"),
+                to: (node: 32, port: "second"),
+            ),
+            (
+                from: (node: 32, port: "color"),
+                to: (node: 28, port: "value"),
+            ),
+        ],
+        next_identifier: 33,
+    ),
+)

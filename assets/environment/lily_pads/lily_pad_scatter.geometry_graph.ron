@@ -1,0 +1,56 @@
+(
+    identifier: "adcfb184e6198d08a398d8d4b357d3dc",
+    version: 1,
+    format: "geometry_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "output",
+                position: (900.0, 160.0),
+            ),
+            (
+                identifier: 2,
+                kind: "area",
+                position: (-190.0, 40.0),
+            ),
+            (
+                identifier: 3,
+                kind: "scatter_in_loop",
+                position: (190.00002, 50.0),
+                values: {"jitter": Number(1.0), "spacing": Number(0.8)},
+            ),
+            (
+                identifier: 4,
+                kind: "randomize_points",
+                position: (490.0, 60.0),
+                values: {"scale_maximum": Number(4.0), "scale_minimum": Number(2.0)},
+            ),
+            (
+                identifier: 5,
+                kind: "place_on_points",
+                position: (760.00006, -80.0),
+                extra: (definitions: [(identifier:"efb6fbc64f5b7b15d123ceef197bd404",path:"environment/lily_pads/lily_pads.prefab.ron")]),
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "points"),
+                to: (node: 3, port: "loop"),
+            ),
+            (
+                from: (node: 3, port: "points"),
+                to: (node: 4, port: "points"),
+            ),
+            (
+                from: (node: 4, port: "points"),
+                to: (node: 5, port: "points"),
+            ),
+            (
+                from: (node: 5, port: "placements"),
+                to: (node: 1, port: "placements"),
+            ),
+        ],
+        next_identifier: 6,
+    ),
+)

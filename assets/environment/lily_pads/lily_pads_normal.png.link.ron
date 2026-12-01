@@ -1,0 +1,10 @@
+(
+    identifier: "5be867debadc005e86682f1631af89c9",
+    source: "library:usd/foliage/lily_pads/textures/lily_pads_normal.png",
+    fingerprint: (
+        path: "usd/foliage/lily_pads/textures/lily_pads_normal.png",
+        byte_length: 14406482,
+        modified_nanoseconds: 1795711056817150526,
+        content_digest: "e45206327f4b2c2dc50045e0f503ca4991bef84b40d56cc52ec11768a43be19a",
+    ),
+)

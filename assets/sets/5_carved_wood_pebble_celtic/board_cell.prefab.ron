@@ -1,0 +1,23 @@
+(
+    identifier: "9eaea2317495de971babb6a270006de1",
+    format_version: 1,
+    entities: [
+        (
+            identifier: "a36b16a28b04c0c9",
+            name: Some("Square_One5"),
+            components: {
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+            },
+        ),
+        (
+            identifier: "8da5585760ba533c",
+            name: Some("square_one"),
+            parent: Some("a36b16a28b04c0c9"),
+            components: {
+                "geometry_graph_mesh": (graph:(identifier:"19a6ca37e6fc4646db64041447ec0f76",path:"sets/5_carved_wood_pebble_celtic/meshes.usdc/Square_One5/square_one.mesh"),materials:[(identifier:"b3ee56f45b21f01573f4c8c009539a8e",path:"sets/5_carved_wood_pebble_celtic/board_cell.surface_shading_graph.ron")],casts_shadows:true),
+                "local_transform": (translation:(0.0,0.0,0.0),rotation:(0.0,0.0,0.0,1.0),scale:(1.0,1.0,1.0)),
+                "render_visibility": (visible:true),
+            },
+        ),
+    ],
+)

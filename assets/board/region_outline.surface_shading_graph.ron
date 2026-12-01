@@ -1,0 +1,136 @@
+(
+    identifier: "5ff7ef4384fc22c15b8316f0509fd438",
+    version: 1,
+    format: "surface_shading_graph",
+    graph: (
+        nodes: [
+            (
+                identifier: 1,
+                kind: "material_output",
+                position: (2150.0, 820.0),
+            ),
+            (
+                identifier: 2,
+                kind: "openpbr_surface",
+                position: (1610.0, 310.0),
+                values: {"base_color": Vector3((0.0, 0.4505, 1.0)), "emission_color": Vector3((0.0135, 0.3541, 0.6124)), "emission_luminance": Float(4000.0)},
+            ),
+            (
+                identifier: 3,
+                kind: "attribute",
+                position: (420.0, 830.0),
+                settings: {"name": "influence.distance"},
+            ),
+            (
+                identifier: 4,
+                kind: "map_range",
+                position: (750.0, 921.0),
+                values: {"from_maximum": Float(0.06), "from_minimum": Float(0.0), "to_maximum": Float(0.0), "to_minimum": Float(1.0)},
+                settings: {"interpolation": "linear"},
+            ),
+            (
+                identifier: 5,
+                kind: "attribute",
+                position: (110.0, 1044.3333),
+                settings: {"name": "view.footprint"},
+            ),
+            (
+                identifier: 6,
+                kind: "math",
+                position: (410.0, 989.99994),
+                values: {"second": Float(1.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 8,
+                kind: "math",
+                position: (1390.0, 1070.0),
+                values: {"second": Float(100000.0)},
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 10,
+                kind: "placement_input",
+                position: (410.0, 1240.0001),
+                settings: {"channel": "4"},
+                name: Some("regions changing"),
+            ),
+            (
+                identifier: 11,
+                kind: "map_range",
+                position: (750.0, 1147.0),
+                values: {"from_maximum": Float(1.0), "to_maximum": Float(0.0), "to_minimum": Float(1.0)},
+            ),
+            (
+                identifier: 12,
+                kind: "math",
+                position: (1070.0, 998.0),
+                settings: {"operation": "multiply"},
+            ),
+            (
+                identifier: 13,
+                kind: "placement_input",
+                position: (1063.0658, 1202.1317),
+                settings: {"channel": "3"},
+                name: Some("board invalid"),
+            ),
+            (
+                identifier: 14,
+                kind: "mix_color",
+                position: (1358.9474, 1236.329),
+                values: {"first": Vector3((0.0135, 0.3541, 0.6124)), "second": Vector3((1.0, 0.05, 0.02))},
+            ),
+        ],
+        links: [
+            (
+                from: (node: 2, port: "surface"),
+                to: (node: 1, port: "surface"),
+            ),
+            (
+                from: (node: 3, port: "value"),
+                to: (node: 4, port: "value"),
+            ),
+            (
+                from: (node: 5, port: "value"),
+                to: (node: 6, port: "first"),
+            ),
+            (
+                from: (node: 6, port: "value"),
+                to: (node: 4, port: "from_maximum"),
+            ),
+            (
+                from: (node: 8, port: "value"),
+                to: (node: 2, port: "emission_luminance"),
+            ),
+            (
+                from: (node: 10, port: "value"),
+                to: (node: 11, port: "value"),
+            ),
+            (
+                from: (node: 4, port: "value"),
+                to: (node: 12, port: "first"),
+            ),
+            (
+                from: (node: 11, port: "value"),
+                to: (node: 12, port: "second"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 8, port: "first"),
+            ),
+            (
+                from: (node: 12, port: "value"),
+                to: (node: 1, port: "opacity_mask"),
+            ),
+            (
+                from: (node: 13, port: "value"),
+                to: (node: 14, port: "factor"),
+            ),
+            (
+                from: (node: 14, port: "color"),
+                to: (node: 2, port: "emission_color"),
+            ),
+        ],
+        next_identifier: 15,
+    ),
+)

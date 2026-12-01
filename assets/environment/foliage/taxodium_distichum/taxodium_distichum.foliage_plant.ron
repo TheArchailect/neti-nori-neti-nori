@@ -1,0 +1,26 @@
+(
+    identifier: "10ef060c7dfb21a0f6d32b5cb4856fd3",
+    species: "Taxodium distichum",
+    variants: [
+        (
+            name: "1",
+            source: "environment/foliage/taxodium_distichum/taxodium_distichum_1.usd",
+        ),
+        (
+            name: "2",
+            source: "environment/foliage/taxodium_distichum/taxodium_distichum_2.usd",
+        ),
+    ],
+    settings: (
+        leaf_cluster_triangles: 4096,
+        wood_cluster_triangles: 65536,
+        coverage_calibration_texels: 16,
+        level_minimum_area_fraction: 0.9,
+        wood_chain_errors_meters: (0.0015, 0.004, 0.01),
+        aggregate_wind_groups: 16,
+        finest_brick_cell_meters: 0.0625,
+        attachment_pivot_tolerance_meters: 0.25,
+        rest_bind_tolerance: 0.002,
+    ),
+    representation_threshold_pixels: 1.0,
+)
