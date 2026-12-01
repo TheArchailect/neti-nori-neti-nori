@@ -141,10 +141,10 @@
         ),
     ],
     viewport_camera: Some((
-        focus: (18.483763, 46.505028, 17.894194),
-        yaw_radians: 5.497787,
+        focus: (25.90012, 46.505028, 24.997757),
+        yaw_radians: 5.3943505,
         tilt_degrees: 59.999996,
-        view_width: 31.722582,
+        view_width: 18.731867,
         altitude: 6.0,
     )),
 )
